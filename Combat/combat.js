@@ -2,7 +2,9 @@
 
 const sword = new Weapon("Sword", 6, 4);
 const player = new Player("Player", 100); // Pelaajan nimi tulee muuttujasta oletusarvoisesti Player
-const goblin = new Monster("Hemogoblin", 20, 10);
+let goblin = new Monster("Hemogoblin", 20, 10);
+const GGoblin = new Monster("Giant Goblin", 50, 20)
+const MGoblin = new Monster("Goblin Master", 100, 30)
 
 let combatEnd = false;
 
@@ -17,6 +19,29 @@ function menu() {
 
 document.getElementById("playerHP").innerText = `player HP: ${player.HP}`;
 document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
+
+async function changeGoblin(){
+  const current_room_number = await playerInfo()
+  if (current_room_number == 1){
+    document.getElementById("goblinImage").src = "/Pictures/goblin.png"
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
+  }
+  else if (current_room_number == 2){
+    document.getElementById("goblinImage").src = "/Pictures/goblin2.png"
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${GGoblin.HP}`;
+    goblin = GGoblin
+  }
+    else if (current_room_number == 3){
+    document.getElementById("goblinImage").src = "/Pictures/goblin3.png"
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${GGoblin.HP}`;
+    goblin = GGoblin
+  }
+    else if (current_room_number == 4){
+    document.getElementById("goblinImage").src = "/Pictures/goblin4.png"
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${GGoblin.HP}`;
+    goblin = GGoblin
+  }
+}
 
 function attack() {
   if (sword.Hit()) {

@@ -3,8 +3,10 @@ function play() {
         audio.play();
       }
 
-function startGame(){
-  // reset old save file if there is any
+async function startGame(){
+    await fetch("/api/reset", {
+    method: "POST"
+  });// reset old save file if there is any
   // add onclick="startGame()" to start button in menu.html
   window.location.href = "../Prologue/prologue.html"; // change url to prologue
 }
