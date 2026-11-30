@@ -2,6 +2,7 @@
 let player = {
   name: "Player",
 };
+
 function nextRoom() {
   window.location.href = "/Combat/combat.html"; // change url to combat
 }
@@ -12,8 +13,7 @@ function play() {
         audio.play();
       }
 
-// Audio html tiedostoon
-// onclick="play()"; this.onclick=null;
+
 
 // Function to change the conversation.
 
@@ -35,7 +35,7 @@ function change(caseNumber) {
   switch (x) {
     case 1:
       conversation.innerText =
-        "Stranger: Hey, you. You're finally awake! How are you feeling?";
+        "?: Hey, you. You're finally awake! How are you feeling?";
       document.getElementById("continue-btn").style.display = "none";
       document.getElementById("next-btn").style.display = "none";
       document.getElementById("good-btn").style.display = "";
@@ -45,7 +45,7 @@ function change(caseNumber) {
     // jos pelaaja valitsi "good" vaihtoehdon, niin näytetään seuraava teksti
     case 2:
       conversation.innerText =
-        "Stranger: I highly doubt that. It's like you fell from the heavens.";
+        "?: I highly doubt that. It's like you fell from the heavens.";
       document.getElementById("good-btn").style.display = "none";
       document.getElementById("bad-btn").style.display = "none";
       document.getElementById("next-btn").style.display = "";
@@ -54,20 +54,20 @@ function change(caseNumber) {
     // jos pelaaja valitsi "bad" vaihtoehdon, niin näytetään seuraava teksti
     case 3:
       conversation.innerText =
-        "Stranger: Well I'm not that surprised. You just fell from the heavens. You should be more careful.";
+        "?: Well I'm not that surprised. You just fell from the heavens. You should be more careful.";
       document.getElementById("good-btn").style.display = "none";
       document.getElementById("bad-btn").style.display = "none";
       document.getElementById("next-btn").style.display = "";
       break;
     case 4:
-      conversation.innerText = "Stranger: Do you remember your name?";
+      conversation.innerText = "?: Do you remember your name?";
       // Lisätään model popup joka kysyy pelaajan nimen
       break;
     case 5:
       conversation.innerText = `Player: Yes.. My name is ${player.name}.`;
       break;
     case 6:
-      conversation.innerText = `Gratos: hihihi söpöö, ${player.name}, Nice to meet you. My name is Gratos. Here, take this sword. You will need it on your journey.`;
+      conversation.innerText = `?: hihihi söpöö, ${player.name}, Nice to meet you. My name is Gratos. Here, take this sword. You will need it on your journey.`;
       break;
     case 7:
       conversation.innerText = `Gratos: ${player.name} WATCH OUT A.......`;
