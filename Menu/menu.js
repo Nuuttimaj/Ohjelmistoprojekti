@@ -17,7 +17,7 @@ function loadGame(){
 
 
 
-//V ariables
+// Variables
 const modal = document.getElementById("modal");
 const yes_button = document.getElementById("yes_button");
 const no_button = document.getElementById("no_button");
