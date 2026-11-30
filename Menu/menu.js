@@ -4,7 +4,7 @@ function play() {
       }
 
 async function startGame(){
-    await fetch("/api/reset", {
+    await fetch("/api/reset", { // reset current room number to 1
     method: "POST"
   });// reset old save file if there is any
   // add onclick="startGame()" to start button in menu.html

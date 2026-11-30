@@ -20,7 +20,7 @@ function menu() {
 document.getElementById("playerHP").innerText = `player HP: ${player.HP}`;
 document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
-async function changeGoblin(){
+async function changeGoblin(){ // change goblin picture, goblin hp and goblin damage
   const current_room_number = await playerInfo()
   if (current_room_number == 1){
     document.getElementById("goblinImage").src = "/Pictures/goblin.png"
