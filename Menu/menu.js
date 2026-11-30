@@ -14,3 +14,35 @@ function loadGame(){
   // add onclick="loadGame()" to load button in menu.html
   // change url to match data in old save file
 }
+
+
+
+//V ariables
+const modal = document.getElementById("modal");
+const yes_button = document.getElementById("yes_button");
+const no_button = document.getElementById("no_button");
+
+
+// Modal displays on window load
+window.onload = function () {
+    openModal();
+};
+
+// Opens modal
+function openModal() {
+  modal.classList.add("show");
+}
+
+// Closes Modal
+function closeModal() {
+  modal.classList.remove("show");
+}
+
+// Button event listeners
+yes_button.addEventListener("click", closeModal);
+no_button.addEventListener("click", closeModal);
+
+// Window closes if user presses no
+function closeWindow(){
+  window.close()
+}

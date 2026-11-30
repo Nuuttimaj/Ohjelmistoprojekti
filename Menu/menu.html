@@ -8,13 +8,21 @@
     <script src="/Menu/menu.js" defer></script>
   </head>
 
+  
   <body>
-    <input type="button" value="PLAY" onclick="play()">
-
     <!-- Audio -->
     <audio id="audio" loop>
       <source src="/Menu/menu.mp3" />
     </audio>
+
+
+    <div id="modal" class="modal-overlay">
+      <div class="modal-box">
+      <button id="yes_button" class="yes_button" onclick="play()">Yes</button>
+      <button id="no_button" class="no_button" onclick="closeWindow()">No</button>
+      <h3>Are you over 12?</h3>
+      </div>
+    </div>
 
     <!-- All content -->
     <div class="content">
