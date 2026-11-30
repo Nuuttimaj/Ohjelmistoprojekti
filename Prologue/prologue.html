@@ -17,14 +17,14 @@
 
     <h1>Prologue</h1>
 
-    <p class="dialog">
+    <p class="dialog prologue-text">
       I was in my room playing videogames. I felt like something was wrong.
       Somebody called me, but I didn't recognize the voice... Who is in my home?
       Almost like the voice was in my head? ZAP* A lighting struck me and
       suddenly I was falling from the sky above the clouds.
     </p>
 
-    <p class="dialog">
+    <p class="dialog prologue-text">
       This game is meant for people over the age of 12. Your decisions will lead
       the story and characters. Meaning there is no going back once the decision
       is made. Movement will happen with a keyboard. Which you will need to type
@@ -35,7 +35,33 @@
       leads... Good luck!
     </p>
 
-    <button class="button" onclick="nextRoom()">Continue</button>
+    <p id="conversation"></p>
 
+    <button class="button" id="next-btn" onclick="change()">Next</button>
+    <button
+      class="button"
+      id="continue-btn"
+      onclick="nextRoom()"
+      style="display: none"
+    >
+      Continue
+    </button>
+
+    <button
+      class="button"
+      id="good-btn"
+      onclick="change(2)"
+      style="display: none"
+    >
+      Good
+    </button>
+    <button
+      class="button"
+      id="bad-btn"
+      onclick="change(3)"
+      style="display: none"
+    >
+      Bad
+    </button>
   </body>
 </html>
