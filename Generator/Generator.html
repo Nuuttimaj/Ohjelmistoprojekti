@@ -1,17 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Dungeon</title>
     <link rel="stylesheet" href="/Generator/generator.css" />
     <script src="/Generator/generator.js" defer></script>
-</head>
+  </head>
 
-<body>
-    <img src="" alt="" class="armor" id="armor">
-    <img src="" alt="" class="upgraded_armor" id="upgraded_armor">
-    <p class="dialog">The generator is here. I can break it in pieces to upgrade my gear and stop the pollution.</p>
-    <button class="button" onclick="nextRoom()"> Next Room</button>
-</body>
+  <body>
+    <img
+      src="/Pictures/generator.jpg"
+      alt=""
+      class="generator"
+      id="generator"
+      style="display: block; cursor: pointer"
+      onclick="breakGenerator()"
+    />
+    <img
+      src="/Pictures/armor.jpg"
+      alt=""
+      class="armor"
+      id="armor"
+      style="display: none"
+    />
+    <p class="dialog" id="dialog">
+      The generator is here. I can break it in pieces to upgrade my gear and
+      stop the pollution.
+    </p>
+    <button class="button" onclick="nextRoom()" style="display: none">
+      Next Room
+    </button>
+  </body>
 </html>
