@@ -9,7 +9,13 @@ const MGoblin = new Monster("Goblin Master", 100, 30)
 let combatEnd = false;
 
 function nextRoom() {
-  window.location.href = "/Navigation/navigation.html";
+  if (MGoblin.HP < 2){
+    window.location.href = "/Winner/winner.html";
+  }
+  else if (GGoblin.HP < 2){
+    window.location.href = "/Generator/generator.html";
+  }
+  else window.location.href = "/Navigation/navigation.html";
 }
 
 // Tämä jos pelaaja kuolee
@@ -40,6 +46,11 @@ async function changeGoblin(){ // change goblin picture, goblin hp and goblin da
     document.getElementById("goblinImage").src = "/Pictures/goblin4.png"
     document.getElementById("goblinHP").innerText = `Goblin HP: ${GGoblin.HP}`;
     goblin = GGoblin
+  }
+    else if (current_room_number == 5){
+    document.getElementById("goblinImage").src = "/Pictures/goblinboss.png"
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${MGoblin.HP}`;
+    goblin = MGoblin
   }
 }
 

@@ -1,7 +1,15 @@
-function nextRoom() {
+
   // break generator
   // upgrade armor
-  window.location.href = "/Combat/combat.html"; // change url to combat
+async function nextRoom(roomNumber){ // change current room to roomNumber parameter
+    await fetch("/api/change_room", {
+    method: "POST",
+    headers: {
+    "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ room: roomNumber }) // Sends room number to save file
+    });
+    window.location.href = "/Combat/combat.html" // change url to combat
 }
 
 function breakGenerator() {
