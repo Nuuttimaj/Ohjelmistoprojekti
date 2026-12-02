@@ -1,0 +1,9 @@
+body {
+    background-color: black;
+}
+
+.peli {
+    background-image: url("testi.png");
+    background-repeat: no-repeat;  
+    background-size: cover;
+}
