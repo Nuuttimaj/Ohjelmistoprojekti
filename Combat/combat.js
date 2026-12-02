@@ -46,7 +46,7 @@ async function changeGoblin(){ // change goblin picture, goblin hp and goblin da
 function attack() {
   if (sword.Hit()) {
     const isDefeated = goblin.takeDamage(sword.damage);
-    document.getElementById("goblinHP").innerText = `player HP: ${goblin.HP}`;
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
     console.log(`${goblin.name} took damage, Goblin HP is now: ${goblin.HP}`); // Vain konsoliin tulostuvaa
 
     if (isDefeated) {
