@@ -8,19 +8,23 @@
     <script src="/Menu/menu.js" defer></script>
   </head>
 
-  
   <body>
     <!-- Audio -->
     <audio id="audio" loop>
       <source src="/Menu/menu.mp3" />
     </audio>
 
-
     <div id="modal" class="modal-overlay">
       <div class="modal-box">
-      <h3>Are you over 12?</h3>
-      <button id="yes_button" class="yes_button" onclick="play()">Yes</button>
-      <button id="no_button" class="no_button" onclick="closeWindow()">No</button>
+        <h3>Are you over 12?</h3>
+        <button id="yes_button" class="yes_button" onclick="play()">Yes</button>
+        <button
+          id="no_button"
+          class="no_button"
+          onclick="window.open('', '_self').close()"
+        >
+          No
+        </button>
       </div>
     </div>
 
@@ -30,8 +34,8 @@
 
       <!-- Buttons -->
       <div class="buttons">
-      <button class="button" onclick="startGame()">Start</button>
-      <button class="button" onclick="loadGame()">Load</button>
+        <button class="button" onclick="startGame()">Start</button>
+        <button class="button" onclick="loadGame()">Load</button>
       </div>
     </div>
   </body>
