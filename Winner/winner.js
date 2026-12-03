@@ -2,7 +2,7 @@ function resetGame() {
   window.location.href = "../Menu/menu.html"; // change url to main menu
 }
 
-// Pitää määrittää x-arvo x++ kun gratos löytyy aka huone 2 navigaatiossa
+// Pitää määrittää x-arvo 2 kun gratos löytyy aka huone 2 navigaatiossa
 let x = 1;
 
 async function printEnding() {
