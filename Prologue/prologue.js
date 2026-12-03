@@ -79,7 +79,7 @@ function change(caseNumber) {
       conversation.innerText = `${player.name}: There's something in my pocket.`;
       break;
     case 10:
-      conversation.innerText = `Tähän kohtaan Millan tekemä sanomalehti?? tai jotain vastaavaa missä kerrotaan pelaajan motiivi`;
+      conversation.innerHTML = `<img src="../Pictures/News.png" alt="news" style="width: 500px; height: 600px;"> ${player.name}: The Goblin master is running a generator in The Dungeon which pollutes the environment!`;
       break;
     case 11:
       conversation.innerText = `${player.name}: I have to find the goblin master and defeat him.`;
