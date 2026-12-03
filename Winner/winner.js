@@ -2,17 +2,15 @@ function resetGame() {
   window.location.href = "../Menu/menu.html"; // change url to main menu
 }
 
-// Pitää määrittää x-arvo 2 kun gratos löytyy aka huone 2 navigaatiossa
-let x = 1;
 
 async function printEnding() {
   let endingFile;
-
+  let x = (await playerInfo()).gratos_joined; // Hakee tiedon onko gratos mukana. Palauttaa true tai false.
   switch (x) {
-    case 1:
+    case false: // Jos gratos ei ole mukana
       endingFile = "/tekstitiedostot/ending_1.txt";
       break;
-    case 2:
+    case true: // Jos gratos on muakan
       endingFile = "/tekstitiedostot/ending_2.txt";
       break;
   }

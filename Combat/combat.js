@@ -28,7 +28,7 @@ document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
 async function changeGoblin() {
   // change goblin picture, goblin hp and goblin damage
-  const current_room_number = await playerInfo();
+  const current_room_number = (await playerInfo()).current_room;
   if (current_room_number == 1) {
     document.getElementById("goblinImage").src = "/Pictures/goblin.png";
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
