@@ -9,19 +9,11 @@
   </head>
 
   <body>
-
     <audio id="audio" loop>
       <source src="/Prologue/prologue.mp3" />
     </audio>
 
     <h1>Prologue</h1>
-
-    <p class="dialog prologue-text">
-      I was in my room playing videogames. I felt like something was wrong.
-      Somebody called me, but I didn't recognize the voice... Who is in my home?
-      Almost like the voice was in my head? ZAP* A lighting struck me and
-      suddenly I was falling from the sky above the clouds.
-    </p>
 
     <p class="dialog prologue-text">
       This game is meant for people over the age of 12. Your decisions will lead
@@ -36,7 +28,17 @@
 
     <p id="conversation"></p>
 
-    <button class="button" id="next-btn" onclick="change(), play()" >Next</button>
+    <div id="modal" hidden class="modal-overlay">
+      <div class="modal-box">
+        <h3>Type your name</h3>
+        <input type="text" id="name-input" maxlength="24" />
+        <button type="button" onclick="savePlayerName()">Next</button>
+      </div>
+    </div>
+
+    <button class="button" id="next-btn" onclick="(change(), play())">
+      Next
+    </button>
     <button
       class="button"
       id="continue-btn"
@@ -49,7 +51,7 @@
     <button
       class="button"
       id="good-btn"
-      onclick="change(2)"
+      onclick="change(3)"
       style="display: none"
     >
       Good
@@ -57,7 +59,7 @@
     <button
       class="button"
       id="bad-btn"
-      onclick="change(3)"
+      onclick="change(4)"
       style="display: none"
     >
       Bad

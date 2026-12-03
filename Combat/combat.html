@@ -26,6 +26,15 @@
         onclick="attack()"
       />
 
+      <div id="death" hidden class="death-screen">
+        <div class="death-box">
+          <p>You died</p>
+          <button class="button" id="menu-btn" onclick="menu()">
+            Back to main menu
+          </button>
+        </div>
+      </div>
+
       <p id="status-text">Click the goblin to kill that mf.</p>
       <p>Konsoliin tulee ilmoitus damagesta</p>
 
@@ -37,16 +46,6 @@
         style="display: none"
       >
         Continue
-      </button>
-
-      <!-- Tämä jos pelaaja kuolee -->
-      <button
-        class="button"
-        id="menu-btn"
-        onclick="menu()"
-        style="display: none"
-      >
-        Back to main menu
       </button>
     </main>
   </body>
