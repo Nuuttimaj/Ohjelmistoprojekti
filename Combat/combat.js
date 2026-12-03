@@ -9,7 +9,13 @@ const MGoblin = new Monster("Goblin Master", 100, 30)
 let combatEnd = false;
 
 function nextRoom() {
-  window.location.href = "/Navigation/navigation.html";
+  if (MGoblin.HP < 2){
+    window.location.href = "/Winner/winner.html";
+  }
+  else if (GGoblin.HP < 2){
+    window.location.href = "/Generator/generator.html";
+  }
+  else window.location.href = "/Navigation/navigation.html";
 }
 
 // Tämä jos pelaaja kuolee
@@ -41,12 +47,17 @@ async function changeGoblin(){ // change goblin picture, goblin hp and goblin da
     document.getElementById("goblinHP").innerText = `Goblin HP: ${GGoblin.HP}`;
     goblin = GGoblin
   }
+    else if (current_room_number == 5){
+    document.getElementById("goblinImage").src = "/Pictures/goblinboss.png"
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${MGoblin.HP}`;
+    goblin = MGoblin
+  }
 }
 
 function attack() {
   if (sword.Hit()) {
     const isDefeated = goblin.takeDamage(sword.damage);
-    document.getElementById("goblinHP").innerText = `player HP: ${goblin.HP}`;
+    document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
     console.log(`${goblin.name} took damage, Goblin HP is now: ${goblin.HP}`); // Vain konsoliin tulostuvaa
 
     if (isDefeated) {

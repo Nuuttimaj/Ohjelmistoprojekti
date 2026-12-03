@@ -1,5 +1,22 @@
-function nextRoom(){
+
   // break generator
   // upgrade armor
-  window.location.href = "/Combat/combat.html"; // change url to combat
+async function nextRoom(roomNumber){ // change current room to roomNumber parameter
+    await fetch("/api/change_room", {
+    method: "POST",
+    headers: {
+    "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ room: roomNumber }) // Sends room number to save file
+    });
+    window.location.href = "/Combat/combat.html" // change url to combat
+}
+
+function breakGenerator() {
+  // break generator
+  document.getElementById("generator").style.display = "none";
+  document.getElementById("armor").style.display = "";
+  document.getElementById("dialog").innerText =
+    "You have broken and recycled the generator and upgraded your armor";
+  document.querySelector(".button").style.display = "";
 }
