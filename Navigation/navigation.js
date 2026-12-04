@@ -1,7 +1,10 @@
-function nextRoom(roomNumber){
-    // add onclick="nextRoom(1/2/3)" to room buttons
-    // change combat.html depending on room number
+async function nextRooms(roomNumber, bool=false){ // change current room to roomNumber parameter
+    await fetch("/api/change_room", {
+    method: "POST",
+    headers: {
+    "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ room: roomNumber, gratos: bool}) // Sends room number to save file
+    });
     window.location.href = "/Combat/combat.html" // change url to combat
-    // change url to generator room
-    // window.location.href = "/Generator/Generator.html"
 }

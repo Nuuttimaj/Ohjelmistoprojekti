@@ -9,6 +9,7 @@
   </head>
 
   <body>
+<<<<<<< HEAD
     <div class = "game">
       
       <!-- <input type="button" value="PLAY" onclick="play()"> -->
@@ -27,6 +28,35 @@
           <button class="button" onclick="startGame()">Start</button>
           <button class="button" onclick="loadGame()">Load</button>
         </div>
+=======
+    <!-- Audio -->
+    <audio id="audio" loop>
+      <source src="/Menu/menu.mp3" />
+    </audio>
+
+    <div id="modal" class="modal-overlay">
+      <div class="modal-box">
+        <h3>Are you over 12?</h3>
+        <button id="yes_button" class="yes_button" onclick="play()">Yes</button>
+        <button
+          id="no_button"
+          class="no_button"
+          onclick="window.open('', '_self').close()"
+        >
+          No
+        </button>
+      </div>
+    </div>
+
+    <!-- All content -->
+    <div class="content">
+      <h1 class="header">The Dungeon</h1>
+
+      <!-- Buttons -->
+      <div class="buttons">
+        <button class="button" onclick="startGame()">Start</button>
+        <button class="button" onclick="loadGame()">Load</button>
+>>>>>>> ef7c9290f2b4eb1a13bf7b8ff2fb95f79605e444
       </div>
     </div>
   </body>
