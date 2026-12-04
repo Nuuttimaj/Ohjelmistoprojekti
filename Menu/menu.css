@@ -1,33 +1,20 @@
-
 body {
-  /* font-family: ; */
+  display: flex;
+
+  font-family: Arial, Helvetica, sans-serif;
   background-color: beige;
 
-  justify-content: center;
-  padding-right: 200px;
-  padding-left: 200px;
-  padding-top: 20px;
+  max-width: 1920px;
+  max-height: 1080px;
 
+  aspect-ratio: 16/9;
 
-}
+  flex-grow: 1;
+  flex-shrink: 0;
 
-/* GAME WINDOW*/
-.game{
-  justify-self: center;
-  justify-content: center;
-  border: solid 10px black;
+  padding: 50px;
 
-  padding: 20px;
-  box-sizing: border-box;
-
-  width: 100%; max-width: 1920px; min-width: 500px;
-  height: 100%; max-height: 1080px; min-height: 900px;
-
-  /* TÄÄ VAIHETAAN?? */
-  /* background-image: url(cave.avif); */
-
-  /* ANIMATION */
-  animation: moveIt 120s linear infinite;
+  overflow: hidden;
 }
 
 /* ANIMATION */
@@ -37,26 +24,38 @@ body {
   }
   to {
     background-position: center left;
-  }
+}
 }
 
-/* MENU BOX */
-.content {
-  /* display: grid; */
-  box-sizing: border-box;
-  place-items: center;
-  background-color: rgba(0, 0, 0, 0.288);
+/* GAME box */
+.game {
+  display: flex;
+  width: 100%; max-width: 1920px;
+  height: 100%; max-height: 1080px;
 
-  height: 100%; max-height: 900px; min-height: 600px;
-  width: 100%; max-width: 600px; min-width: 400px;
+  border: solid 7px black;
+  padding: 20px;
+
+  background-image: url(cave.avif);
+  /* animation */
+  animation: moveIt 120s linear infinite; 
+
+  justify-content: center;
+}
+
+/* MENU box */
+.content {
+  width: 100%; max-width: 600px;
+  height: 100%; max-height: 900px;
+
   border: solid 5px black;
-  justify-self: center;
+  background-color: rgba(0, 0, 0, 0.477);
+
   justify-items: center;
 
-
 }
 
-/* THE DUNGEON TEXT */
+/* THE DUNGEON text */
 .header {
   display: flex;
   justify-self: center;
@@ -64,16 +63,16 @@ body {
   color: white;
 }
 
+/* button shadow movement */
 .button:active {
   box-shadow: 0 5px black;
   transform: translateY(4px);
 }
 
-/* BUTTONS */
+
 .buttons {
   display: flex;
   flex-direction: column;
-  justify-self: center;
   gap: 50px;
   width: 100%; max-width: 300px; /*button width*/
 }
@@ -81,20 +80,22 @@ body {
 /* START, LOAD TEXTS */
 .button {
   display: flex;
-  cursor: pointer; /* changes the cursor when hovered on top */
-  padding: 10px;
+
   border: solid 5px black;
+  padding: 10px;
   box-shadow: 0 9px rgba(0, 0, 0, 0.644);
 
-  /* TEXT, FONT, COLORS */
-  justify-content: center;
+  cursor: pointer; /*changes the cursor when hovered on top */
   text-decoration: inherit; /* clicking the buttons won't change how they look */
+
   font-size: 30px;
   color: white;
   background-color: gray;
+  
+  justify-content: center;
 }
 
-
+/*POPUP*/
 .modal-overlay {
   display: none;
   position: fixed;

@@ -53,7 +53,7 @@ function change(caseNumber) {
       break;
     case 2:
       conversation.innerText =
-        "?: Hey, you. You're finally awake! How are you feeling?";
+        "???: Hey, you. You're finally awake! How are you feeling?";
       document.getElementById("continue-btn").style.display = "none";
       document.getElementById("next-btn").style.display = "none";
       document.getElementById("good-btn").style.display = "";
@@ -90,6 +90,7 @@ function change(caseNumber) {
       break;
     case 8:
       conversation.innerText = `Gratos: ${player.name} WATCH OUT A.......`;
+      // tähän nimi isolla!
       break;
     case 9:
       conversation.innerText = `${player.name}: ...What? Where am I? What happened?`;
