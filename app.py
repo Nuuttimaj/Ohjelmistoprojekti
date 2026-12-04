@@ -30,6 +30,7 @@ def change_room():
 
     # Set current_room to the number sent from javascript
     save_data["current_room"] = request_data["room"]
+    save_data["gratos_joined"] = request_data["gratos"] # set gratos to true or false
 
     with open("savegame.json", "w") as x:
         json.dump(save_data, x, indent=2)
@@ -37,11 +38,12 @@ def change_room():
     return save_data
 
 @app.route("/api/reset", methods=["POST"])
-def reset(): # reset current room to 1 in savegame.json
+def reset(): # reset current room to 1 and gratos to false in savegame.json
     with open("savegame.json", "r") as x:
         data = json.load(x)
 
     data["current_room"] = 1
+    data["gratos_joined"] = False
 
     with open("savegame.json", "w") as x:
         json.dump(data, x, indent=2)
