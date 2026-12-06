@@ -1,12 +1,9 @@
 {
-  "player_name": "Leevi",
-  "player_age": 22,
-  "player_hp": 200,
-  "player_inventory": [
-    "Leather Armour"
-  ],
+  "player_name": "",
+  "player_age": 0,
+  "player_hp": 250,
   "weapon_name": "Sword",
-  "weapon_damage": 21,
+  "weapon_damage": 36,
   "current_room": 5,
   "gratos_joined": true
 }
