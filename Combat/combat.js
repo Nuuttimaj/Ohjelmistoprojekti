@@ -29,9 +29,6 @@ document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
 async function upgrade_player() {
   const response = await fetch("/api/upgrade", { method: "POST" });
-  if (!response.ok) {
-    throw new Error(`Upgrade failed (${response.status})`);
-  }
   console.log("Player upgraded");
 
   const stats = await response.json();
@@ -41,10 +38,6 @@ async function upgrade_player() {
     `${player.name} HP: ${player.HP}`;
   console.log(`Player HP upgraded to: ${player.HP}`);
   console.log(`Sword damage upgraded to: ${sword.damage}`);
-}
-
-async function gratosJoin() {
-  document.getElementById("status-text").innerText = "Gratos joined you!";
 }
 
 async function changeGoblin() {
@@ -97,11 +90,7 @@ async function attack() {
       }
 
       if (current_room_number === 3) {
-        try {
-          await gratosJoin();
-        } catch (error) {
-          document.getElementById("status-text").innerText = error.message;
-        }
+        document.getElementById("status-text").innerText = "Gratos joined you!";
       }
 
       console.log("Äijä delas");
