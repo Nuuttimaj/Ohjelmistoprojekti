@@ -1,6 +1,6 @@
 "use strict";
 
-const sword = new Weapon("Sword", 6, 4);
+const sword = new Weapon("Sword", 6);
 const playerName = sessionStorage.getItem("playerName") || "Player";
 const player = new Player(playerName, 100);
 let goblin = new Monster("Hemogoblin", 20, 10);
