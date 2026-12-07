@@ -78,17 +78,23 @@ async function changeGoblin() {
     goblin = GGoblin;
   } else if (current_room_number == 5) {
     document.getElementById("goblinImage").src = "/Pictures/goblinboss.png";
-    if (stats.gratos_joined == true) MGoblin.HP = 70;
+    if (stats.gratos_joined === true) {
+      MGoblin.HP = 70;
+      document.getElementById("status-text").innerText =
+        "Gratos launched himself towards the Master Goblin and dealt 30 damage";
+    }
     document.getElementById("goblinHP").innerText = `Goblin HP: ${MGoblin.HP}`;
     goblin = MGoblin;
   }
 }
 
 async function attack() {
+  document.getElementById("status-text").innerText =
+    "Attack by pressing the goblin!";
+
   if (sword.Hit()) {
     const isDefeated = goblin.takeDamage(sword.damage);
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
-    console.log(`${goblin.name} took damage, Goblin HP is now: ${goblin.HP}`); // Vain konsoliin tulostuvaa
 
     if (isDefeated) {
       if (current_room_number >= 2) {
