@@ -1,6 +1,6 @@
 "use strict";
 
-const sword = new Weapon("Sword", 6);
+const sword = new Weapon("Sword", 4);
 const playerName = sessionStorage.getItem("playerName") || "Player";
 const player = new Player(playerName, 100);
 let goblin = new Monster("Hemogoblin", 20, 10);
@@ -10,6 +10,10 @@ const MGoblin = new Monster("Goblin Master", 100, 30);
 let combatEnd = false;
 let current_room_number = 1;
 
+function audio() {
+  var audio = document.getElementById("audio");
+  audio.play();
+}
 
 function nextRoom() {
   if (MGoblin.HP < 2) {
@@ -89,6 +93,8 @@ async function attack() {
       if (current_room_number >= 2) {
         try {
           await upgrade_player();
+          document.getElementById("status-text").innerText =
+            `The Goblin backed down and and dropped an upgrade material! | Your HP: ${player.HP} | Sword damage: ${sword.damage}`;
         } catch (error) {
           document.getElementById("status-text").innerText = error.message;
         }
@@ -107,10 +113,8 @@ async function attack() {
     const PlayerDefeat = player.takeDamage(goblin.deals);
     document.getElementById("playerHP").innerText =
       `${player.name} HP: ${player.HP}`;
-    console.log(`You swing your sword but missed! Player HP: ${player.HP}`); // Vain konsoliin tulostuvaa
 
     if (PlayerDefeat) {
-      console.log("Ai mun olkapää! Kuolit");
       document.getElementById("goblinImage").style.pointerEvents = "none";
       document.getElementById("death").hidden = false;
     }
