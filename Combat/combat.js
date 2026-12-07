@@ -78,6 +78,7 @@ async function changeGoblin() {
     goblin = GGoblin;
   } else if (current_room_number == 5) {
     document.getElementById("goblinImage").src = "/Pictures/goblinboss.png";
+    if (stats.gratos_joined == true) MGoblin.HP = 70
     document.getElementById("goblinHP").innerText = `Goblin HP: ${MGoblin.HP}`;
     goblin = MGoblin;
   }
