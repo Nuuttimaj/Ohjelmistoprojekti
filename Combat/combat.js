@@ -10,6 +10,7 @@ const MGoblin = new Monster("Goblin Master", 100, 30);
 let combatEnd = false;
 let current_room_number = 1;
 
+
 function nextRoom() {
   if (MGoblin.HP < 2) {
     window.location.href = "/Winner/winner.html";
@@ -21,6 +22,10 @@ function nextRoom() {
 // Tämä jos pelaaja kuolee
 function menu() {
   window.location.href = "/Menu/menu.html";
+}
+
+function play() {
+  document.getElementById("modal").classList.remove("show");
 }
 
 document.getElementById("playerHP").innerText =

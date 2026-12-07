@@ -16,6 +16,14 @@
 
   <body onload="changeGoblin()">
     <main>
+      <div id="modal" class="modal-overlay show">
+        <div class="modal-box">
+          <h3>Goblin stands in your way!</h3>
+          <button id="yes_button" class="yes_button" onclick="play()">
+            Attack!
+          </button>
+        </div>
+      </div>
       <p id="goblinHP"></p>
       <p id="playerHP"></p>
       <img

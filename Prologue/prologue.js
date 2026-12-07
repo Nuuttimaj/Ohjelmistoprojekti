@@ -89,7 +89,7 @@ function change(caseNumber) {
       conversation.innerText = `?: Well, hello ${player.name}! Nice to meet you. My name is Gratos. Here, take this sword. You will need it on your journey.`;
       break;
     case 8:
-      conversation.innerText = `Gratos: ${player.name} WATCH OUT A.......`;
+      conversation.innerText = `GRATOS: ${player.name.toUpperCase()} WATCH OUT A.......`;
       break;
     case 9:
       conversation.innerText = `${player.name}: ...`;
@@ -111,9 +111,6 @@ function change(caseNumber) {
       break;
     case 15:
       conversation.innerText = `${player.name}: I have to find the goblin master and defeat him.`;
-      break;
-    case 16:
-      conversation.innerText = "A goblin stands in your way.";
       document.getElementById("continue-btn").style.display = "";
       document.getElementById("next-btn").style.display = "none";
       break;
