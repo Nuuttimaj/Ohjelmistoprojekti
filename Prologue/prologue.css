@@ -1,91 +1,93 @@
-  @import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
 
 body {
-  background-image: url("../Pictures/nettisivutausta.png");
-  background-size: cover;
-
-  justify-items: center;
-
-  max-width: 1920px;
-  max-height: 1080px;
-
-  padding: 50px;
-
-  overflow: hidden; /* ei scrollaa */
-
   font-family: "Press Start 2P", monospace;
   letter-spacing: 2px;
   line-height: 2;
-}
 
-.game {
-  /* ima: solid 10px white; */
-  background-image: url("../Pictures/testi.png");
-  background-color: white;
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-
-  justify-items: center;
+  background-color: black;
+  background-image: url("../Pictures/nettisivutausta.png");
+  background-size: cover;
 
   padding: 50px;
 
-  width: 100%; max-width: 1100px;
-  height: auto;
-  
+  overflow: hidden;
+
+  justify-items: center;
+  align-items: center;
+  text-align: center;
 }
 
- .prologue-text {
+/* PROLOGUE - box */
+.prolog {
+  width: 25vw;
+
+  border: solid 5px gray;
   background-color: black;
-  font-size: 22px;
+
+  padding: 2vw;
+
+  font-size: 0.7vw;
   color: white;
-  border: solid 5px  white;
-
-  height: 550px;
-  width: 550px;
-
-  text-align: center;
-} 
-
-p {
-  color: white;
-  font-size: 20px;
-  text-align: center;
-
-  border: solid 5px white;
-  background-color: rgba(0, 0, 0, 0.42);
-  padding: 20px;
 }
 
+/* DIALOG-box */
+.dialog {
+  width: 25vw;
+
+  border: solid 5px gray;
+  background-color: black;
+
+  padding: 2vw;
+
+  font-size: 0.7vw;
+  color: white;
+}
+
+
+/* button shadow movement */
 .button:active {
   box-shadow: 0 5px black;
   transform: translateY(4px);
 }
-
-.button {
-  display: flex;
-
-  border: solid 5px black;
-  padding: 10px;
-  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
-
-  cursor: pointer; /*changes the cursor when hovered on top*/
-  text-decoration: inherit; /* clicking the buttons won't change how they look */
-  display: inline;
-
-  font-size: 20px;
-  color: white;
-  background-color: gray;
+/*button hover*/
+.button:hover {
+  background-color: rgb(85, 85, 85);
 }
 
+/* BUTTONS */
+.buttons {
+  display: flex;
+  align-items: center;
+  width: 10vw; /*button width*/
+  justify-self: center;
+}
 
+/* START, LOAD TEXTS */
+.button {
+  display: flex;
+  display: inline;
 
+  border: solid 5px black;
+  padding: 0.5vw;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
 
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
 
+  font-size: 1vw;
+  color: white;
+  background-color: gray;
 
-
-
-
+  justify-content: center;
+  justify-items: center;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+}
 
 
 .modal-overlay:not([hidden]) {
@@ -130,12 +132,17 @@ p {
   text-decoration: inherit; /* clicking the buttons won't change how they look */
   color: white;
   background-color: gray;
-
+  
   position: left;
   font-size: 15px;
+  font-family: "Press Start 2P", monospace;
 }
 
 .modal_button:active {
   box-shadow: 0 5px black;
   transform: translateY(4px);
+}
+
+.modal_button:hover {
+  background-color: rgb(85, 85, 85);
 }
