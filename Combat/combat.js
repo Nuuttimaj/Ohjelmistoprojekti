@@ -4,8 +4,8 @@ const sword = new Weapon("Sword", 6);
 const playerName = sessionStorage.getItem("playerName") || "Player";
 const player = new Player(playerName, 100);
 let goblin = new Monster("Hemogoblin", 30, 10);
-const GGoblin = new Monster("Giant Goblin", 100, 20);
-const MGoblin = new Monster("Goblin Master", 200, 30);
+const GGoblin = new Monster("Giant Goblin", 50, 15);
+const MGoblin = new Monster("Goblin Master", 150, 30);
 
 let combatEnd = false;
 let current_room_number = 1;
