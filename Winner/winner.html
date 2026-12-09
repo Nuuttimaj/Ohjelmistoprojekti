@@ -10,10 +10,18 @@
   </head>
 
   <body>
-    <h1>The End</h1>
-
+    <h1 id="ending-title" style="display: none">The End</h1>
+    <p class="conversation" id="conversation"></p>
     <p class="dialog" id="endingText"></p>
 
-    <button class="button" onclick="resetGame()">Back to Main Menu</button>
+    <button
+      class="button"
+      id="menu-btn"
+      onclick="resetGame()"
+      style="display: none"
+    >
+      Back to Main Menu
+    </button>
+    <button class="button" id="next-btn" onclick="change()">Next</button>
   </body>
 </html>

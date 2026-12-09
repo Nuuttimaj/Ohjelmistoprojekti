@@ -1,6 +1,6 @@
 "use strict";
 
-const sword = new Weapon("Sword", 6, 4);
+const sword = new Weapon("Sword", 4);
 const playerName = sessionStorage.getItem("playerName") || "Player";
 const player = new Player(playerName, 100);
 let goblin = new Monster("Hemogoblin", 20, 10);
@@ -8,6 +8,12 @@ const GGoblin = new Monster("Giant Goblin", 50, 20);
 const MGoblin = new Monster("Goblin Master", 100, 30);
 
 let combatEnd = false;
+let current_room_number = 1;
+
+function audio() {
+  var audio = document.getElementById("audio");
+  audio.play();
+}
 
 function nextRoom() {
   if (MGoblin.HP < 2) {
@@ -22,13 +28,39 @@ function menu() {
   window.location.href = "/Menu/menu.html";
 }
 
+function play() {
+  document.getElementById("modal").classList.remove("show");
+}
+
 document.getElementById("playerHP").innerText =
   `${player.name} HP: ${player.HP}`;
 document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
+async function upgrade_player() {
+  const response = await fetch("/api/upgrade", { method: "POST" });
+  console.log("Player upgraded");
+
+  const stats = await response.json();
+  player.HP = stats.player_hp;
+  sword.damage = stats.weapon_damage;
+  document.getElementById("playerHP").innerText =
+    `${player.name} HP: ${player.HP}`;
+  console.log(`Player HP upgraded to: ${player.HP}`);
+  console.log(`Sword damage upgraded to: ${sword.damage}`);
+}
+
 async function changeGoblin() {
   // change goblin picture, goblin hp and goblin damage
-  const current_room_number = (await playerInfo()).current_room;
+  const stats = await playerInfo();
+  current_room_number = Number(stats.current_room);
+  if (![1, 2, 3, 4, 5].includes(current_room_number)) {
+    current_room_number = 1;
+  }
+  player.HP = Number(stats.player_hp ?? player.HP);
+  sword.damage = Number(stats.weapon_damage ?? sword.damage);
+  document.getElementById("playerHP").innerText =
+    `${player.name} HP: ${player.HP}`;
+
   if (current_room_number == 1) {
     document.getElementById("goblinImage").src = "/Pictures/goblin.png";
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
@@ -46,19 +78,35 @@ async function changeGoblin() {
     goblin = GGoblin;
   } else if (current_room_number == 5) {
     document.getElementById("goblinImage").src = "/Pictures/goblinboss.png";
+    if (stats.gratos_joined === true) {
+      MGoblin.HP = 70;
+      document.getElementById("status-text").innerText =
+        "Gratos launched himself towards the Master Goblin and dealt 30 damage";
+    }
     document.getElementById("goblinHP").innerText = `Goblin HP: ${MGoblin.HP}`;
     goblin = MGoblin;
   }
 }
 
-function attack() {
+async function attack() {
+  document.getElementById("status-text").innerText =
+    "Attack by pressing the goblin!";
+
   if (sword.Hit()) {
     const isDefeated = goblin.takeDamage(sword.damage);
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
-    console.log(`${goblin.name} took damage, Goblin HP is now: ${goblin.HP}`); // Vain konsoliin tulostuvaa
 
     if (isDefeated) {
-      console.log("Äijä delas");
+      if (current_room_number >= 2) {
+        try {
+          await upgrade_player();
+          document.getElementById("status-text").innerText =
+            `The Goblin backed down and and dropped an upgrade material! | Your HP: ${player.HP} | Sword damage: ${sword.damage}`;
+        } catch (error) {
+          document.getElementById("status-text").innerText = error.message;
+        }
+      }
+
       document.getElementById("goblinImage").style.pointerEvents = "none"; // estää goblinin kuvan klikkauksen
       document.getElementById("continue-btn").style.display = "";
       return;
@@ -67,10 +115,8 @@ function attack() {
     const PlayerDefeat = player.takeDamage(goblin.deals);
     document.getElementById("playerHP").innerText =
       `${player.name} HP: ${player.HP}`;
-    console.log(`You swing your sword but missed! Player HP: ${player.HP}`); // Vain konsoliin tulostuvaa
 
     if (PlayerDefeat) {
-      console.log("Ai mun olkapää! Kuolit");
       document.getElementById("goblinImage").style.pointerEvents = "none";
       document.getElementById("death").hidden = false;
     }

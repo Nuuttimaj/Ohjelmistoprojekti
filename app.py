@@ -30,7 +30,9 @@ def change_room():
 
     # Set current_room to the number sent from javascript
     save_data["current_room"] = request_data["room"]
-    save_data["gratos_joined"] = request_data["gratos"] # set gratos to true or false
+    save_data["gratos_joined"] = (
+        save_data.get("gratos_joined", False) or request_data.get("gratos", False)
+    )
 
     with open("savegame.json", "w") as x:
         json.dump(save_data, x, indent=2)
@@ -44,11 +46,27 @@ def reset(): # reset current room to 1 and gratos to false in savegame.json
 
     data["current_room"] = 1
     data["gratos_joined"] = False
+    data["player_hp"] = 100
+    data["weapon_damage"] = 6
 
     with open("savegame.json", "w") as x:
         json.dump(data, x, indent=2)
 
     return data
+
+@app.route("/api/upgrade", methods=["POST"])
+def upgrade_player():
+    path = os.path.join(BASE_DIR, "savegame.json")
+
+    with open (path, "r") as stats:
+        data = json.load(stats)
+
+    data["player_hp"] = data.get("player_hp", 100) + 50
+    data["weapon_damage"] = data.get("weapon_damage", 6) + 10
+
+    with open(path, "w") as stats:
+        json.dump(data, stats, indent=2)
+    return jsonify(data)
 
 if __name__ == "__main__":
   app.run(host='0.0.0.0', port=10000, debug=True)

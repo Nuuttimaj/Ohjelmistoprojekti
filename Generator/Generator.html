@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Dungeon</title>
     <link rel="stylesheet" href="/Generator/generator.css" />
+    <script src="/SavingLoading/saveload.js" defer></script>
     <script src="/Generator/generator.js" defer></script>
   </head>
 
@@ -14,7 +15,7 @@
       alt=""
       class="generator"
       id="generator"
-      style="display: block; cursor: pointer"
+      style="display: none; cursor: pointer"
       onclick="breakGenerator()"
     />
     <img
@@ -24,11 +25,28 @@
       id="armor"
       style="display: none"
     />
-    <p class="dialog" id="dialog">
-      The generator is here. I can break it in pieces to upgrade my gear and
-      stop the pollution.
-    </p>
-    <button class="button" onclick="nextRoom(5)" style="display: none">
+    <img
+      src="/Pictures/WhoIsThis.jpg"
+      alt="GratosWannabe"
+      class="gratos"
+      id="gratos"
+      style="display: none"
+    />
+    <p class="dialog" id="dialog"></p>
+    <button
+      class="button"
+      id="dialog-next"
+      onclick="change()"
+      style="display: none"
+    >
+      Next
+    </button>
+    <button
+      class="button"
+      id="next-room"
+      onclick="nextRoom(5)"
+      style="display: none"
+    >
       Next Room
     </button>
   </body>

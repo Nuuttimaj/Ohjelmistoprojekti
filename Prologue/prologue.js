@@ -86,26 +86,36 @@ function change(caseNumber) {
       conversation.innerText = `Player: Yes.. My name is ${player.name}.`;
       break;
     case 7:
-      conversation.innerText = `?: hihihi söpöö, ${player.name}, Nice to meet you. My name is Gratos. Here, take this sword. You will need it on your journey.`;
+      conversation.innerText = `?: Well, hello ${player.name}! Nice to meet you. My name is Gratos. Here, take this sword. You will need it on your journey.`;
       break;
     case 8:
+<<<<<<< HEAD
       conversation.innerText = `Gratos: ${player.name} WATCH OUT A.......`;
       // tähän nimi isolla!
+=======
+      conversation.innerText = `GRATOS: ${player.name.toUpperCase()} WATCH OUT A.......`;
+>>>>>>> origin/main
       break;
     case 9:
-      conversation.innerText = `${player.name}: ...What? Where am I? What happened?`;
+      conversation.innerText = `${player.name}: ...`;
       break;
     case 10:
-      conversation.innerText = `${player.name}: There's something in my pocket.`;
+      conversation.innerText = `${player.name}: ...What? Where am I? What happened?`;
       break;
     case 11:
-      conversation.innerHTML = `<img src="../Pictures/News.png" alt="news" style="width: 500px; height: 600px;"> ${player.name}: The Goblin master is running a generator in The Dungeon which pollutes the environment!`;
+      conversation.innerText = `${player.name}: It seems like I was transported here. Somehow...`;
       break;
     case 12:
-      conversation.innerText = `${player.name}: I have to find the goblin master and defeat him.`;
+      conversation.innerText = `${player.name}: WAIT?? I AM IN A DUNGEON??`;
       break;
     case 13:
-      conversation.innerText = "A goblin stands in your way.";
+      conversation.innerText = `${player.name}: I need to find a way out. There is a poster on the stone wall.`;
+      break;
+    case 14:
+      conversation.innerHTML = `<img src="../Pictures/News.png" alt="news" style="width: 500px; height: 600px;"> ${player.name}: The Goblin master is running a generator in The Dungeon which pollutes the environment!`;
+      break;
+    case 15:
+      conversation.innerText = `${player.name}: I have to find the goblin master and defeat him.`;
       document.getElementById("continue-btn").style.display = "";
       document.getElementById("next-btn").style.display = "none";
       break;
