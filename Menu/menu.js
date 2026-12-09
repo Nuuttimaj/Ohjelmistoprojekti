@@ -1,14 +1,7 @@
-<<<<<<< HEAD
-// function play() {
-//         var audio = document.getElementById("audio");
-//         audio.play();
-//       }
-=======
 function play() {
   var audio = document.getElementById("audio");
   audio.play();
 }
->>>>>>> origin/main
 
 async function startGame() {
   await fetch("/api/reset", {
