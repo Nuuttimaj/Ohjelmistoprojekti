@@ -42,7 +42,7 @@ body {
   box-shadow: 0 5px black;
   transform: translateY(4px);
 }
-
+/*button hover*/
 .button:hover {
   background-color: rgb(85, 85, 85);
 }
@@ -143,6 +143,9 @@ body {
   box-shadow: 0 5px black;
   transform: translateY(4px);
 }
+.yes_button:hover {
+  background-color: rgb(85, 85, 85);
+}
 
 /* No button */
 .no_button {
@@ -169,4 +172,8 @@ body {
 .no_button:active {
   box-shadow: 0 5px black;
   transform: translateY(4px);
+}
+
+.no_button:hover {
+  background-color: rgb(85, 85, 85);
 }
