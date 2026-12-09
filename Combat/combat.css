@@ -1,5 +1,22 @@
 body {
-  text-align: center;
+
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+
+  max-width: 1920px;
+  max-height: 1080px;
+
+  padding: 50px;
+
+  overflow: hidden;
+}
+
+.game {
+  background-image: url("Pictures\testi.png");
+  border: solid 5px white;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 img {
@@ -29,6 +46,17 @@ img {
   border-radius: 8px;
 }
 
+
+
+
+
+
+
+
+
+
+
+/*POPUP*/
 .modal-overlay {
   display: none;
   position: fixed;
@@ -39,20 +67,26 @@ img {
   background: rgba(0, 0, 0, 0.5);
 }
 
-/* Show the modal */
+/* Show the modal*/
 .modal-overlay.show {
   display: block;
 }
 
 /* The modal box */
 .modal-box {
-  background: white;
+  background-color: #2b2b2b;
+  border: 10px solid rgb(99, 99, 99);
+  padding: 50px;
   width: 90%;
   max-width: 400px;
   margin: 100px auto;
-  padding: 20px;
-  border-radius: 10px;
   position: relative;
+  text-align: center;
+  width: 450px;
+  max-width: 90%;
+  box-sizing: border-box;
+  color: rgb(225, 225, 225);
+  font-size: 20px;
 }
 
 /* Yes button */
@@ -60,8 +94,24 @@ img {
   position: left;
   right: 12px;
   top: 8px;
+
+  border: solid 5px black;
+  padding: 10px;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  font-size: 30px;
+  color: white;
+  background-color: gray;
+
+  position: left;
   font-size: 24px;
-  border: none;
-  background: none;
-  cursor: pointer;
 }
+
+.yes_button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+

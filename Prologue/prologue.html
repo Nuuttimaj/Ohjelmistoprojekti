@@ -9,60 +9,64 @@
   </head>
 
   <body>
+
     <audio id="audio" loop>
       <source src="/Prologue/prologue.mp3" />
     </audio>
 
-    <h1>Prologue</h1>
+    <!-- <div class="game"> -->
+      <p class="prologue-text">
+        This game is meant for people over the age of 12. Your decisions will lead the story and characters. 
+        Meaning there is no going back once the decision is made. 
+        Movement will happen with a keyboard. 
+        Which you will need to type in when given the chance. 
+        The available directions will be displayed on the screen. 
+        The combat is randomized. 
+        Remember: better damage means lower chance to hit. 
+        Combat is pressing 'Enter' and hoping you will hit. 
+        There will always be a checkpoint before a fight. 
+        Choose a path and see where it leads... 
+        Good luck!
+      </p>
 
-    <p class="dialog prologue-text">
-      This game is meant for people over the age of 12. Your decisions will lead
-      the story and characters. Meaning there is no going back once the decision
-      is made. Movement will happen with a keyboard. Which you will need to type
-      in when given the chance. The available directions will be displayed on
-      the screen. The combat is randomized. Remember: better damage means lower
-      chance to hit. Combat is pressing 'Enter' and hoping you will hit. There
-      will always be a checkpoint before a fight. Choose a path and see where it
-      leads... Good luck!
-    </p>
+      <p id="conversation"></p>
 
-    <p id="conversation"></p>
-
-    <div id="modal" hidden class="modal-overlay">
-      <div class="modal-box">
-        <h3>Type your name</h3>
-        <input type="text" id="name-input" maxlength="24" />
-        <button type="button" onclick="savePlayerName()">Next</button>
+      <div id="modal" hidden class="modal-overlay">
+        <div class="modal-box">
+          <h3>Type your name</h3>
+          <input type="text" id="name-input" maxlength="24" />
+          <button type="button" class="modal_button" onclick="savePlayerName()">Next</button>
+        </div>
       </div>
-    </div>
 
-    <button class="button" id="next-btn" onclick="(change(), play())">
-      Next
-    </button>
-    <button
-      class="button"
-      id="continue-btn"
-      onclick="nextRoom()"
-      style="display: none"
-    >
-      Continue
-    </button>
+      <button class="button" id="next-btn" onclick="(change(), play())">
+        Next
+      </button>
+      <button
+        class="button"
+        id="continue-btn"
+        onclick="nextRoom()"
+        style="display: none"
+      >
+        Continue
+      </button>
 
-    <button
-      class="button"
-      id="good-btn"
-      onclick="change(3)"
-      style="display: none"
-    >
-      Good
-    </button>
-    <button
-      class="button"
-      id="bad-btn"
-      onclick="change(4)"
-      style="display: none"
-    >
-      Bad
-    </button>
+      <button
+        class="button"
+        id="good-btn"
+        onclick="change(3)"
+        style="display: none"
+      >
+        Good
+      </button>
+      <button
+        class="button"
+        id="bad-btn"
+        onclick="change(4)"
+        style="display: none"
+      >
+        Bad
+      </button>
+      <!-- </div> -->
   </body>
 </html>

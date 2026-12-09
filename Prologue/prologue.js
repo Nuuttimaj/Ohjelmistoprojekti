@@ -89,12 +89,7 @@ function change(caseNumber) {
       conversation.innerText = `?: Well, hello ${player.name}! Nice to meet you. My name is Gratos. Here, take this sword. You will need it on your journey.`;
       break;
     case 8:
-<<<<<<< HEAD
-      conversation.innerText = `Gratos: ${player.name} WATCH OUT A.......`;
-      // tähän nimi isolla!
-=======
       conversation.innerText = `GRATOS: ${player.name.toUpperCase()} WATCH OUT A.......`;
->>>>>>> origin/main
       break;
     case 9:
       conversation.innerText = `${player.name}: ...`;
