@@ -1,11 +1,11 @@
 "use strict";
 
-const sword = new Weapon("Sword", 4);
+const sword = new Weapon("Sword", 6);
 const playerName = sessionStorage.getItem("playerName") || "Player";
 const player = new Player(playerName, 100);
-let goblin = new Monster("Hemogoblin", 20, 10);
-const GGoblin = new Monster("Giant Goblin", 50, 20);
-const MGoblin = new Monster("Goblin Master", 100, 30);
+let goblin = new Monster("Hemogoblin", 30, 10);
+const GGoblin = new Monster("Giant Goblin", 100, 20);
+const MGoblin = new Monster("Goblin Master", 200, 30);
 
 let combatEnd = false;
 let current_room_number = 1;
@@ -79,7 +79,7 @@ async function changeGoblin() {
   } else if (current_room_number == 5) {
     document.getElementById("goblinImage").src = "/Pictures/goblinboss.png";
     if (stats.gratos_joined === true) {
-      MGoblin.HP = 70;
+      MGoblin.HP -= 30;
       document.getElementById("status-text").innerText =
         "Gratos launched himself towards the Master Goblin and dealt 30 damage";
     }
@@ -97,7 +97,7 @@ async function attack() {
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
     if (isDefeated) {
-      if (current_room_number >= 2) {
+      if (current_room_number >= 2 && current_room_number <= 4) {
         try {
           await upgrade_player();
           document.getElementById("status-text").innerText =
@@ -105,6 +105,9 @@ async function attack() {
         } catch (error) {
           document.getElementById("status-text").innerText = error.message;
         }
+      } else if (current_room_number === 5) {
+        document.getElementById("status-text").innerText =
+          "The Master Goblin has been defeated!";
       }
 
       document.getElementById("goblinImage").style.pointerEvents = "none"; // estää goblinin kuvan klikkauksen
