@@ -7,15 +7,18 @@ async function startGame() {
   await fetch("/api/reset", {
     // reset current room number to 1 and gratos to false
     method: "POST",
-  }); // reset old save file if there is any
-  // add onclick="startGame()" to start button in menu.html
+  });
   window.location.href = "../Prologue/prologue.html"; // change url to prologue
 }
 
-function loadGame() {
-  // load old save file if there is any
-  // add onclick="loadGame()" to load button in menu.html
-  // change url to match data in old save file
+async function loadGame() {
+  const saveData = await playerInfo()
+  if (saveData.current_room == 1){
+    window.location.href = "../Prologue/prologue.html";
+  }
+    else if (saveData.current_room > 1){
+    window.location.href = "../Combat/combat.html";
+  }
 }
 
 // Variables
