@@ -1,7 +1,7 @@
 {
-  "player_hp": 300,
+  "player_hp": 100,
   "weapon_name": "Sword",
-  "weapon_damage": 46,
-  "current_room": 5,
-  "gratos_joined": true
+  "weapon_damage": 6,
+  "current_room": 1,
+  "gratos_joined": false
 }

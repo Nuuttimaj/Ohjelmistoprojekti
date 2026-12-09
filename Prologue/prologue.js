@@ -27,11 +27,13 @@ function savePlayerName() {
   change(6);
 }
 
+document.getElementById("conversation").style.display = "none";
 // Funktio dialogin vaihtoon.
 
 let x = 0;
 
 function change(caseNumber) {
+  document.getElementById("conversation").style.display = "";
   if (caseNumber !== undefined) {
     x = caseNumber;
   } else if (x === 3 || x === 4) {
@@ -39,13 +41,11 @@ function change(caseNumber) {
   } else {
     x++;
   }
-  const conversation = document.getElementById("conversation");
-  document.querySelectorAll(".prologue-text").forEach((paragraph) => {
-    paragraph.hidden = true;
-  });
 
+  const conversation = document.getElementById("conversation");
   switch (x) {
     case 1:
+      document.getElementById("prologue-text").hidden = true;
       conversation.innerText = `I was in my room playing videogames. I felt like something was wrong.
       Somebody called me, but I didn't recognize the voice... Who is in my home?
       Almost like the voice was in my head? ZAP* A lighting struck me and
