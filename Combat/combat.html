@@ -20,7 +20,6 @@
       <source src="/Combat/combat.mp3" />
     </audio>
 
-    <div class="game">
       <main>
         <div id="modal" class="modal-overlay show">
           <div class="modal-box">
@@ -37,8 +36,10 @@
             </button>
           </div>
         </div>
-        <p id="goblinHP"></p>
+        <div class="HP">
         <p id="playerHP"></p>
+        <p id="goblinHP"></p>
+        </div>
         <img
           class="goblinPic"
           id="goblinImage"
@@ -49,7 +50,7 @@
 
         <div id="death" hidden class="death-screen">
           <div class="death-box">
-            <p>You died</p>
+            <p>You Died</p>
             <button class="button" id="menu-btn" onclick="menu()">
               Back to main menu
             </button>
@@ -68,6 +69,5 @@
           Continue
         </button>
       </main>
-    </div>
   </body>
 </html>
