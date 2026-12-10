@@ -146,6 +146,13 @@ body {
   width: 20vw;
 }
 
+.gratos{
+  width: 40vw;
+  position: absolute;
+  left: 0;
+  padding-left: 20vw;
+}
+
 
 .modal-overlay:not([hidden]) {
   display: block;
