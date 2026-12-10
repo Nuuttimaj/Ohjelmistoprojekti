@@ -101,7 +101,8 @@ async function attack() {
         try {
           await upgrade_player();
           document.getElementById("status-text").innerText =
-            `The Goblin backed down and and dropped an upgrade material! | Your HP: ${player.HP} | Sword damage: ${sword.damage}`;
+            `The Goblin backed down and and dropped an upgrade material! 
+            | Your HP: ${player.HP} | Sword damage: ${sword.damage} |`;
         } catch (error) {
           document.getElementById("status-text").innerText = error.message;
         }

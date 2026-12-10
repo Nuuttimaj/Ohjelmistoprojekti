@@ -9,10 +9,10 @@ body {
   background-color: black;
   background-image: url("../Pictures/combat.png");
   background-size: cover;
+  background-repeat: no-repeat;
 
-  padding: 50px;
+  overflow: hidden; /*estää scrollien käytön*/
 
-  overflow: hidden;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -33,8 +33,7 @@ img {
 }
 
 .goblinPic {
-  width: 500px;
-  height: 400px;
+  width: 40vw;
 }
 
 .death-screen:not([hidden]) {
@@ -63,7 +62,7 @@ img {
   font-size: 2vw;
 }
 
-.button {
+.death_button {
  position: left;
   right: 12px;
   top: 8px;
@@ -77,6 +76,36 @@ img {
 
   color: rgb(91, 0, 0);
   background-color: rgb(37, 33, 33);
+
+  font-size: 1vw;
+  font-family: "Press Start 2P", monospace;
+}
+
+/* button shadow movement */
+.death_button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.death_button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+.button {
+ position: left;
+  right: 12px;
+  top: 8px;
+
+  border: solid 5px black;
+  padding: 0.8vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  color: white;
+  background-color: gray;
 
   font-size: 1vw;
   font-family: "Press Start 2P", monospace;

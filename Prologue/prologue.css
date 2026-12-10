@@ -34,7 +34,13 @@ body {
 
 /* DIALOG-box */
 .dialog {
-  width: 25vw;
+  position: fixed;
+  bottom: 0;
+  display: flex;
+  /*pitää vielä saada keskelle*/
+
+  width: 50vw;
+  height: 8vw;
 
   border: solid 5px gray;
   background-color: black;
