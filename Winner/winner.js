@@ -2,6 +2,11 @@ function resetGame() {
   window.location.href = "../Menu/menu.html"; // change url to main menu
 }
 
+function play() {
+  var audio = document.getElementById("audio");
+  audio.play();
+}
+
 async function printEnding() {
   const endingText = document.getElementById("endingText");
   try {
@@ -57,7 +62,9 @@ function change(caseNumber) {
       break;
     case 8:
       document.getElementById("conversation").style.display = "none";
+      document.getElementById("hemogoblin").style.display = "none";
       document.getElementById("ending-title").style.display = "";
+      document.getElementById("endingText").style.display = "";
       printEnding();
       document.getElementById("next-btn").style.display = "none";
       document.getElementById("menu-btn").style.display = "";

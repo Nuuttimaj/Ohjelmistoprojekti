@@ -1,5 +1,30 @@
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
 body {
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+
+  background-color: black;
+  background-image: url("../Pictures/combat.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  overflow: hidden; /*estää scrollien käytön*/
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
+  color: white
+}
+
+.HP{
+  display: flex;
+  gap: 45vw;
+  align-items: center;
+  justify-content: center;
 }
 
 img {
@@ -8,9 +33,10 @@ img {
 }
 
 .goblinPic {
-  width: 500px;
-  height: 400px;
+  width: 40vw;
+  /* cursor: pointer; */
 }
+
 
 .death-screen:not([hidden]) {
   position: fixed;
@@ -23,12 +49,90 @@ img {
 }
 
 .death-box {
-  padding: 15px;
-  background: white;
-  color: black;
-  border-radius: 8px;
+  background-color: #000000;
+  border: 10px solid rgb(91, 0, 0);
+  padding: 1vw;
+  width: 90%;
+  max-width: 400px;
+  margin: 100px auto;
+  position: relative;
+  text-align: center;
+  width: 450px;
+  max-width: 90%;
+  box-sizing: border-box;
+  color: rgb(91, 0, 0);
+  font-size: 2vw;
 }
 
+.death_button {
+ position: left;
+  right: 12px;
+  top: 8px;
+
+  border: solid 5px black;
+  padding: 0.8vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  color: rgb(91, 0, 0);
+  background-color: rgb(37, 33, 33);
+
+  font-size: 1vw;
+  font-family: "Press Start 2P", monospace;
+}
+
+/* button shadow movement */
+.death_button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.death_button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+.button {
+ position: left;
+  right: 12px;
+  top: 8px;
+
+  border: solid 5px black;
+  padding: 0.8vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  color: white;
+  background-color: gray;
+
+  font-size: 1vw;
+  font-family: "Press Start 2P", monospace;
+}
+
+/* button shadow movement */
+.button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+
+
+
+
+
+
+
+
+/*POPUP*/
 .modal-overlay {
   display: none;
   position: fixed;
@@ -39,29 +143,56 @@ img {
   background: rgba(0, 0, 0, 0.5);
 }
 
-/* Show the modal */
+/* Show the modal*/
 .modal-overlay.show {
   display: block;
 }
 
 /* The modal box */
 .modal-box {
-  background: white;
+  background-color: #2b2b2b;
+  border: 10px solid rgb(99, 99, 99);
+  padding: 50px;
   width: 90%;
   max-width: 400px;
   margin: 100px auto;
-  padding: 20px;
-  border-radius: 10px;
   position: relative;
+  text-align: center;
+  width: 450px;
+  max-width: 90%;
+  box-sizing: border-box;
+  color: rgb(225, 225, 225);
+  font-size: 20px;
 }
 
 /* Yes button */
 .yes_button {
-  position: left;
+ position: left;
   right: 12px;
   top: 8px;
+
+  border: solid 5px black;
+  padding: 10px;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  color: white;
+  background-color: gray;
+
+  position: left;
   font-size: 24px;
-  border: none;
-  background: none;
-  cursor: pointer;
+  font-family: "Press Start 2P", monospace;
 }
+
+/* button shadow movement */
+.yes_button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.yes_button:hover {
+  background-color: rgb(85, 85, 85);
+}
+

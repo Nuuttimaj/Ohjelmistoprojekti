@@ -10,18 +10,29 @@
   </head>
 
   <body>
+
+    <audio id="audio" loop>
+      <source src="/Winner/menu.mp3" />
+    </audio>
+
+    <img src="../Pictures/goblinboss.png" id="hemogoblin" class="hemogoblin">
+
     <h1 id="ending-title" style="display: none">The End</h1>
+    <div class="textbox">
     <p class="conversation" id="conversation"></p>
-    <p class="dialog" id="endingText"></p>
+    </div>
+    <p class="endingText" id="endingText" style="display: none"></p>
 
     <button
-      class="button"
+      class="menu-button"
       id="menu-btn"
       onclick="resetGame()"
       style="display: none"
     >
       Back to Main Menu
     </button>
-    <button class="button" id="next-btn" onclick="change()">Next</button>
+    <div class="buttons">
+    <button class="button" id="next-btn" onclick="(change(), play())">Next</button>
+    </div>
   </body>
 </html>

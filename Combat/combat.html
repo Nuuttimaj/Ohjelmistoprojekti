@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Combat</title>
+    <title>The Dungeon</title>
     <link rel="stylesheet" href="combat.css" />
 
     <script src="/SavingLoading/saveload.js" defer></script>
@@ -19,52 +19,58 @@
     <audio id="audio" loop>
       <source src="/Combat/combat.mp3" />
     </audio>
-    <main>
-      <div id="modal" class="modal-overlay show">
-        <div class="modal-box">
-          <h3>Goblin stands in your way!</h3>
-          <button
-            id="yes_button"
-            class="yes_button"
-            onclick="
-              audio();
-              play();
-            "
-          >
-            Attack!
-          </button>
+
+      <main>
+        <div id="modal" class="modal-overlay show">
+          <div class="modal-box">
+            <h3>Goblin stands in your way!</h3>
+            <button
+              id="yes_button"
+              class="yes_button"
+              onclick="
+                audio();
+                play();
+              "
+            >
+              Attack!
+            </button>
+          </div>
         </div>
-      </div>
-      <p id="goblinHP"></p>
-      <p id="playerHP"></p>
-      <img
-        class="goblinPic"
-        id="goblinImage"
-        src=""
-        alt=""
-        onclick="attack()"
-      />
-
-      <div id="death" hidden class="death-screen">
-        <div class="death-box">
-          <p>You died</p>
-          <button class="button" id="menu-btn" onclick="menu()">
-            Back to main menu
-          </button>
+        <div class="HP">
+        <p id="playerHP"></p>
+        <p id="goblinHP"></p>
         </div>
-      </div>
+        <img
+          class="goblinPic"
+          id="goblinImage"
+          src=""
+          alt=""
+          onclick="attack()"
+        />
 
-      <p id="status-text">Attack by pressing the goblin!</p>
+        <div id="death" hidden class="death-screen">
+          <div class="death-box">
+            <p>You Died</p>
+            <button class="death_button" id="load-btn" onclick="loadGame()">
+              Load
+            </button>
+            <button class="death_button" id="menu-btn" onclick="menu()">
+              Back to main menu
+            </button>
+          </div>
+        </div>
 
-      <!-- Tämä sitten kun pelaaja on päihittänyt goblinin -->
-      <button
-        class="button"
-        id="continue-btn"
-        onclick="nextRoom()"
-        style="display: none"
-      >
-        Continue
-      </button>
-    </main>
+        <p id="status-text">Attack by pressing the goblin!</p>
+
+        <!-- Tämä sitten kun pelaaja on päihittänyt goblinin -->
+        <button
+          class="button"
+          id="continue-btn"
+          onclick="nextRoom()"
+          style="display: none"
+        >
+          Continue
+        </button>
+      </main>
   </body>
 </html>

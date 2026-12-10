@@ -10,6 +10,11 @@
   </head>
 
   <body>
+
+    <audio id="audio" loop>
+      <source src="/Generator/prologue.mp3" />
+    </audio>
+
     <img
       src="/Pictures/generator.jpg"
       alt=""
@@ -26,17 +31,22 @@
       style="display: none"
     />
     <img
-      src="/Pictures/WhoIsThis.jpg"
-      alt="GratosWannabe"
+      src="/Pictures/gratos.png"
+      alt=""
       class="gratos"
       id="gratos"
       style="display: none"
     />
+
+    <div class="textbox">
     <p class="dialog" id="dialog"></p>
+    </div>
+
+    <div class="buttons">
     <button
       class="button"
       id="dialog-next"
-      onclick="change()"
+      onclick="(change(), play())"
       style="display: none"
     >
       Next
@@ -49,5 +59,6 @@
     >
       Next Room
     </button>
+    </div>
   </body>
 </html>

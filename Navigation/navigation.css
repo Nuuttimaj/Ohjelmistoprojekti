@@ -1,0 +1,40 @@
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+body {
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+
+  background-color: black;
+  background-image: url("../Pictures/navigation.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  overflow: hidden; /*estää scrollien käytön*/
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white
+}
+
+.pic{
+width: 1920;
+height: 1820;
+}
+
+.text{
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+  color: rgb(255, 255, 255);
+
+  padding: 1vw;
+}
+
+/*button hover*/
+.area:hover {
+ cursor: pointer; /*changes the cursor when hovered on top */
+}

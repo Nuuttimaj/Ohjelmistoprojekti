@@ -1,0 +1,159 @@
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+body {
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+
+  background-color: black;
+  background-image: url("../Pictures/nettisivutausta.png");
+  background-size: cover;
+
+  padding: 50px;
+
+  overflow: hidden;
+
+  justify-items: center;
+  align-items: center;
+  text-align: center;
+}
+
+.conversation{
+  width: 50vw;
+  height: 8vw;
+
+  border: solid 5px gray;
+  background-color: black;
+
+  padding: 2vw;
+
+  font-size: 0.6vw;
+  color: white;
+
+}
+
+.textbox{
+  display: flex;
+  position: absolute;  
+  padding-left: 20vw;
+  bottom: 0;
+  padding-right: 20vw;
+
+
+}
+
+
+/* The ending text */
+.endingText {
+  width: 25vw;
+
+  border: solid 5px gray;
+  background-color: black;
+
+  padding: 2vw;
+
+  font-size: 0.6vw;
+  color: white;
+}
+
+h1{
+  width: 25vw;
+
+  font-size: 2vw;
+  color: white;
+}
+
+.hemogoblin{
+  display: flex;
+  height: 42vw;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding-left: 20vw;
+
+}
+
+.buttons{
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding-bottom: 14vw;
+  padding-right: 23vw;
+
+}
+
+/* button shadow movement */
+.button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+
+/* Button to main menu */
+.button {
+  display: flex;
+  display: inline;
+
+  border: solid 5px black;
+  padding: 0.5vw;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  font-size: 0.7vw;
+  color: white;
+  background-color: gray;
+
+  justify-content: center;
+  justify-items: center;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+  
+}
+
+
+/* button shadow movement */
+.menu-button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.menu-button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+/* Button to main menu */
+.menu-button {
+  display: flex;
+  display: inline;
+
+  border: solid 5px black;
+  padding: 0.5vw;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  font-size: 0.7vw;
+  color: white;
+  background-color: gray;
+
+  justify-content: center;
+  justify-items: center;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+}

@@ -1,42 +1,88 @@
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
 body {
-  background-image: url(cave.avif);
-  animation: moveIt 10s linear infinite;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+
+  background-color: black;
+  background-image: url("../Pictures/nettisivutausta.png");
+  background-size: cover;
+
+  padding: 50px;
+
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
 }
 
-@keyframes moveIt {
-  from {
-    background-position: center right;
-  }
-  to {
-    background-position: center left;
-  }
-}
+/* MENU box */
 .content {
-  font: 100;
-  background-color: aliceblue;
-  display: inline-block;
-  border: 1px;
-  text-align: center;
+  width: 50vw;
+  height: 100%; max-height: 60vw;
+
+  border: solid 5px gray;
+  background-color: rgba(32, 32, 32, 0.495);
+
+  padding-bottom: 50px;
 }
 
+/* THE DUNGEON text */
 .header {
-  font: 100;
+  display: flex;
+  font-size: 5vw;
+  color: white;
 }
 
+/* button shadow movement */
+.button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+/* BUTTONS */
 .buttons {
-  font: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4vw;
+  width: 30vw; /*button width*/
+  justify-self: center;
 }
 
-.start {
-  font: 100;
+/* START, LOAD TEXTS */
+.button {
+  display: flex;
+
+  border: solid 5px black;
+  padding: 10px;
+  padding-left: 40px;
+  padding-right: 40px;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  font-size: 2vw;
+  color: white;
+  background-color: gray;
+  
+  justify-content: center;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
 }
 
-.load {
-  font: 100;
-}
 
 
+/*POPUP*/
 .modal-overlay {
   display: none;
   position: fixed;
@@ -47,20 +93,27 @@ body {
   background: rgba(0, 0, 0, 0.5);
 }
 
-/* Show the modal */
+/* Show the modal*/
 .modal-overlay.show {
   display: block;
 }
 
 /* The modal box */
 .modal-box {
-  background: white;
+  background-color: #2b2b2b;
+  border: 10px solid rgb(99, 99, 99);
+  padding: 50px;
   width: 90%;
   max-width: 400px;
   margin: 100px auto;
-  padding: 20px;
-  border-radius: 10px;
   position: relative;
+  text-align: center;
+  width: 450px;
+  max-width: 90%;
+  box-sizing: border-box;
+  color: rgb(225, 225, 225);
+  font-size: 20px;
+  
 }
 
 /* Yes button */
@@ -68,10 +121,30 @@ body {
   position: left;
   right: 12px;
   top: 8px;
+
+  border: solid 5px black;
+  padding: 10px;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  color: white;
+  background-color: gray;
+
+  position: left;
   font-size: 24px;
-  border: none;
-  background: none;
-  cursor: pointer;
+  font-family: "Press Start 2P", monospace;
+  
+
+}
+
+.yes_button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+.yes_button:hover {
+  background-color: rgb(85, 85, 85);
 }
 
 /* No button */
@@ -79,8 +152,28 @@ body {
   position: right;
   right: 12px;
   top: 8px;
+
+  border: solid 5px black;
+  padding: 10px;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  color: white;
+  background-color: gray;
+
+  position: left;
   font-size: 24px;
-  border: none;
-  background: none;
-  cursor: pointer;
+  font-family: "Press Start 2P", monospace;
+  
+}
+
+.no_button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+
+.no_button:hover {
+  background-color: rgb(85, 85, 85);
 }
