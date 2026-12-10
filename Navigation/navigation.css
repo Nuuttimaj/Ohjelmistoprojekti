@@ -1,21 +1,35 @@
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
 
 body {
-  /* font-family: ; */
-  background-color: beige;
-  padding-right: 200px;
-  padding-left: 200px;
-  padding-top: 20px;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+
+  background-color: black;
+  background-image: url("../Pictures/combat.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  overflow: hidden; /*estää scrollien käytön*/
+
+  display: flex;
   justify-content: center;
-  max-height:1080px;
-  max-width: 1920px;
+  align-items: center;
+  text-align: center;
+  color: white
 }
 
-.peli{
-  justify-self: center;
-  justify-content: center;
-  border: solid 10px black;
-  padding: 50px;
-  
-  width: 100%; max-width: 1920px;
-  height: 100%; max-height: 1080px;
+.pic{
+width: 1920;
+height: 1820;
+}
+
+.text{
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+  color: rgb(255, 255, 255);
+
+  padding: 1vw;
 }
