@@ -43,6 +43,7 @@ function change(caseNumber) {
       dialog.innerText = `Gratos: Break the generator and I will upgrade your armor and sword. You will need it to defeat the Goblin Master!`;
       break;
     case 5:
+      document.getElementById("gratos").style.display = "none";
       document.getElementById("dialog-next").style.display = "none";
       document.getElementById("generator").style.display = "";
       break;
