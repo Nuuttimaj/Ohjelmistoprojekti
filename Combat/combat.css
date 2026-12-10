@@ -34,7 +34,9 @@ img {
 
 .goblinPic {
   width: 40vw;
+  /* cursor: pointer; */
 }
+
 
 .death-screen:not([hidden]) {
   position: fixed;

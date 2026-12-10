@@ -62,9 +62,9 @@ function change(caseNumber) {
       break;
     case 8:
       document.getElementById("conversation").style.display = "none";
+      document.getElementById("hemogoblin").style.display = "none";
       document.getElementById("ending-title").style.display = "";
       document.getElementById("endingText").style.display = "";
-      document.getElementById("hemogoblin").style.display = "none";
       printEnding();
       document.getElementById("next-btn").style.display = "none";
       document.getElementById("menu-btn").style.display = "";
