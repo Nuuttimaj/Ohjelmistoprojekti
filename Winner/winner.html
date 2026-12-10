@@ -10,9 +10,14 @@
   </head>
 
   <body>
+
+    <audio id="audio" loop>
+      <source src="/Winner/menu.mp3" />
+    </audio>
+
     <h1 id="ending-title" style="display: none">The End</h1>
     <p class="conversation" id="conversation"></p>
-    <p class="dialog" id="endingText"></p>
+    <p class="endingText" id="endingText" style="display: none"></p>
 
     <button
       class="button"
@@ -22,6 +27,6 @@
     >
       Back to Main Menu
     </button>
-    <button class="button" id="next-btn" onclick="change()">Next</button>
+    <button class="button" id="next-btn" onclick="(change(), play())">Next</button>
   </body>
 </html>

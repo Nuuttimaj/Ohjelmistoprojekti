@@ -1,3 +1,8 @@
+function play() {
+  var audio = document.getElementById("audio");
+  audio.play();
+}
+
 // break generator
 // upgrade armor
 async function nextRoom(roomNumber, bool = false) {

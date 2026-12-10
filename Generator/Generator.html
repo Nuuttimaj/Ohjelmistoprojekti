@@ -10,6 +10,11 @@
   </head>
 
   <body>
+
+    <audio id="audio" loop>
+      <source src="/Generator/prologue.mp3" />
+    </audio>
+
     <img
       src="/Pictures/generator.jpg"
       alt=""
@@ -36,7 +41,7 @@
     <button
       class="button"
       id="dialog-next"
-      onclick="change()"
+      onclick="(change(), play())"
       style="display: none"
     >
       Next

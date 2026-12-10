@@ -33,3 +33,8 @@ height: 1820;
 
   padding: 1vw;
 }
+
+/*button hover*/
+.area:hover {
+ cursor: pointer; /*changes the cursor when hovered on top */
+}
