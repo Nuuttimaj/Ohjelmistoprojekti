@@ -20,7 +20,8 @@ body {
 }
 
 .conversation{
-    width: 25vw;
+  width: 40vw;
+  height: 4vw;
 
   border: solid 5px gray;
   background-color: black;
@@ -29,6 +30,16 @@ body {
 
   font-size: 0.6vw;
   color: white;
+
+}
+
+.textbox{
+  display: flex;
+  position: absolute;  
+  padding-left: 20vw;
+  bottom: 0;
+  padding-right: 20vw;
+
 
 }
 
@@ -53,6 +64,24 @@ h1{
   color: white;
 }
 
+.hemogoblin{
+  display: flex;
+  height: 40vw;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding-left: 20vw;
+
+}
+
+.buttons{
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding-bottom: 10vw;
+  padding-right: 28vw;
+
+}
 
 /* button shadow movement */
 .button:active {
@@ -65,8 +94,47 @@ h1{
 }
 
 
+
 /* Button to main menu */
 .button {
+  display: flex;
+  display: inline;
+
+  border: solid 5px black;
+  padding: 0.5vw;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  font-size: 0.7vw;
+  color: white;
+  background-color: gray;
+
+  justify-content: center;
+  justify-items: center;
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2;
+  
+}
+
+
+/* button shadow movement */
+.menu-button:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.menu-button:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+/* Button to main menu */
+.menu-button {
   display: flex;
   display: inline;
 
