@@ -33,9 +33,6 @@
     <br>
       Good luck!
     </p>
-
-    <p id="conversation" class="dialog"></p>
-
       <div id="modal" hidden class="modal-overlay">
         <div class="modal-box">
           <h3>Type your name</h3>
@@ -44,7 +41,17 @@
         </div>
       </div>
 
-      <button class="button" id="next-btn" onclick="(change(), play())">
+      <p id="news" class="news"></p>
+      <div class="textbox">
+        <p id="conversation" class="dialog"></p>
+      </div>
+
+      <button class="button1" id="next-btn1" onclick="(change(), play())">
+        Next
+      </button>
+
+      <div class="buttons">
+      <button class="button" id="next-btn" style="display: none" onclick="(change(), play())">
         Next
       </button>
       <button
@@ -72,5 +79,7 @@
       >
         Bad
       </button>
+      </div>
+      
   </body>
 </html>

@@ -34,10 +34,11 @@ body {
 
 /* DIALOG-box */
 .dialog {
-  position: fixed;
+  /* position: fixed;
   bottom: 0;
   display: flex;
-  /*pitää vielä saada keskelle*/
+  align-items: center;
+  pitää vielä saada keskelle */
 
   width: 50vw;
   height: 8vw;
@@ -51,6 +52,16 @@ body {
   color: white;
 }
 
+.textbox{
+  display: flex;
+  position: absolute;
+  padding-left: 20vw;
+  bottom: 0;
+  padding-right: 20vw;
+
+
+}
+
 
 /* button shadow movement */
 .button:active {
@@ -62,12 +73,14 @@ body {
   background-color: rgb(85, 85, 85);
 }
 
-/* BUTTONS */
-.buttons {
-  display: flex;
-  align-items: center;
-  width: 10vw; /*button width*/
-  justify-self: center;
+
+.buttons{
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding-bottom: 14vw;
+  padding-right: 23vw;
+
 }
 
 /* START, LOAD TEXTS */
@@ -88,11 +101,49 @@ body {
   color: white;
   background-color: gray;
 
-  justify-content: center;
-  justify-items: center;
   font-family: "Press Start 2P", monospace;
   letter-spacing: 2px;
-  line-height: 2;
+  line-height: 2; 
+}
+
+/* button shadow movement */
+.button1:active {
+  box-shadow: 0 5px black;
+  transform: translateY(4px);
+}
+/*button hover*/
+.button1:hover {
+  background-color: rgb(85, 85, 85);
+}
+
+
+
+
+/* START, LOAD TEXTS */
+.button1 {
+  display: flex;
+  display: inline;
+
+  border: solid 5px black;
+  padding: 0.5vw;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  box-shadow: 0 9px rgba(0, 0, 0, 0.644);
+
+  cursor: pointer; /*changes the cursor when hovered on top */
+  text-decoration: inherit; /* clicking the buttons won't change how they look */
+
+  font-size: 1vw;
+  color: white;
+  background-color: gray;
+
+  font-family: "Press Start 2P", monospace;
+  letter-spacing: 2px;
+  line-height: 2; 
+}
+
+.news{
+  width: 20vw;
 }
 
 

@@ -22,7 +22,7 @@ body {
 
 .HP{
   display: flex;
-  gap: 60vw;
+  gap: 45vw;
   align-items: center;
   justify-content: center;
 }
