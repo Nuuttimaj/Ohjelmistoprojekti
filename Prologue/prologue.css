@@ -30,6 +30,7 @@ body {
 
   font-size: 0.7vw;
   color: white;
+  margin: 0 auto;
 }
 
 /* DIALOG-box */
@@ -58,6 +59,7 @@ body {
   padding-left: 20vw;
   bottom: 0;
   padding-right: 20vw;
+  margin: 0 auto;
 }
 
 
@@ -142,9 +144,7 @@ body {
 .news{
   width: 20vw;
   display: flex;
-  position: absolute;
-  /* padding-left: 20vw;
-  padding-right: 20vw; */
+  margin: 0 auto;
 }
 
 .gratos{

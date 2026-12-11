@@ -54,7 +54,7 @@ body {
   align-items: center;
   gap: 4vw;
   width: 30vw; /*button width*/
-  justify-self: center;
+  margin: 0 auto;
 }
 
 /* START, LOAD TEXTS */

@@ -55,6 +55,8 @@ body {
 
   font-size: 0.6vw;
   color: white;
+  margin: 0 auto;
+
 }
 
 h1{
@@ -62,6 +64,7 @@ h1{
 
   font-size: 2vw;
   color: white;
+  margin: 0 auto;
 }
 
 .hemogoblin{

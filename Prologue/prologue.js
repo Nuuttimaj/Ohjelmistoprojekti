@@ -49,10 +49,7 @@ function change(caseNumber) {
   switch (x) {
     case 1:
       document.getElementById("prologue-text").hidden = true;
-      conversation.innerText = `I was in my room playing videogames. I felt like something was wrong.
-      Somebody called me, but I didn't recognize the voice... Who is in my home?
-      Almost like the voice was in my head? ZAP* A lighting struck me and
-      suddenly I was falling from the sky above the clouds.`;
+      conversation.innerText = `I was in my room playing videogames. I felt like something was wrong. Somebody called me, but I didn't recognize the voice... Who is in my home? Almost like the voice was in my head? ZAP* A lighting struck me and suddenly I was falling from the sky above the clouds.`;
       document.getElementById("next-btn1").style.display = "none";
       document.getElementById("next-btn").style.display = "";
       break;
