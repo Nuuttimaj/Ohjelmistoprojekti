@@ -141,6 +141,10 @@ body {
 
 .news{
   width: 20vw;
+  display: flex;
+  position: absolute;
+  /* padding-left: 20vw;
+  padding-right: 20vw; */
 }
 
 .gratos{
