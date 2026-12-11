@@ -28,6 +28,10 @@ function menu() {
   window.location.href = "/Menu/menu.html";
 }
 
+function retry() {
+  window.location.reload();
+}
+
 function play() {
   document.getElementById("modal").classList.remove("show");
 }
