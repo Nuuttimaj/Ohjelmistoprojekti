@@ -8,21 +8,24 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 @app.route("/")
 def home():
+  # Make game menu as the home page
   return send_from_directory(os.path.join(BASE_DIR, "Menu"), "menu.html")
 
 @app.route("/<folder>/<path:filename>")
 def serve_menu(folder, filename):
+  # Map game pages and assets from their folders
   return send_from_directory(os.path.join(BASE_DIR, folder), filename)
 
 @app.route("/api/player_info", methods=["GET"])
-def get_player_info(): #Take data from savegame.json
+def get_player_info():
+    # Return the current saved player and room data
     with open("savegame.json", "r") as x:
         data = json.load(x)
     return data
 
 @app.route("/api/change_room", methods=["POST"])
 def change_room():
-    # Get the JSON data sent from javaScript
+    # Read the room selection sent by the game
     request_data = request.get_json()
 
     with open("savegame.json", "r") as x:
@@ -30,6 +33,7 @@ def change_room():
 
     # Set current_room to the number sent from javascript
     save_data["current_room"] = request_data["room"]
+    # Mark Gratos as joined once the player has met him
     save_data["gratos_joined"] = (
         save_data.get("gratos_joined", False) or request_data.get("gratos", False)
     )
@@ -40,7 +44,8 @@ def change_room():
     return save_data
 
 @app.route("/api/reset", methods=["POST"])
-def reset(): # reset current room to 1 and gratos to false in savegame.json
+def reset():
+    # reset game data to default values
     with open("savegame.json", "r") as x:
         data = json.load(x)
 
@@ -56,6 +61,7 @@ def reset(): # reset current room to 1 and gratos to false in savegame.json
 
 @app.route("/api/upgrade", methods=["POST"])
 def upgrade_player():
+    # Load saved stats, apply the upgrade and save the updated values
     path = os.path.join(BASE_DIR, "savegame.json")
 
     with open (path, "r") as stats:

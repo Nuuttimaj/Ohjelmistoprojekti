@@ -104,7 +104,7 @@ async function attack() {
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
     if (isDefeated) {
-      // Upgrades after winning battles and show the victory message.
+      // Upgrades after winning battles and show the victory message. Except for the Master Goblin.
       if (current_room_number >= 2 && current_room_number <= 4) {
         try {
           await upgrade_player();
