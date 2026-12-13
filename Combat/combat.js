@@ -19,7 +19,7 @@ function nextRoom() {
   if (MGoblin.HP < 2) {
     window.location.href = "/Winner/winner.html";
   } else if (GGoblin.HP < 2) {
-    window.location.href = "/Generator/Generator.html";
+    window.location.href = "/Generator/generator.html";
   } else window.location.href = "/Navigation/navigation.html";
 }
 
