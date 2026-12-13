@@ -37,7 +37,7 @@ img {
   /* cursor: pointer; */
 }
 
-
+/* Hidden death modal  */
 .death-screen:not([hidden]) {
   position: fixed;
   inset: 0;
@@ -48,6 +48,7 @@ img {
   background: rgba(0, 0, 0, 0.6);
 }
 
+/* Death Modal */
 .death-box {
   background-color: #000000;
   border: 10px solid rgb(91, 0, 0);
@@ -92,7 +93,6 @@ img {
 .death_button:hover {
   background-color: rgb(85, 85, 85);
 }
-
 
 .button {
  position: left;

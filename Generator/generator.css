@@ -20,7 +20,7 @@ body {
   text-align: center;
 }
 
-
+/* Gratos image */
 .gratos{
   width: 40vw;
   position: absolute;
@@ -64,7 +64,7 @@ body {
   background-color: rgb(85, 85, 85);
 }
 
-
+/* Buttons div */
 .buttons{
   position: absolute;
   bottom: 0;

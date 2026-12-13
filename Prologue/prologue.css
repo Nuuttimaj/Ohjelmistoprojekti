@@ -53,6 +53,7 @@ body {
   color: white;
 }
 
+/* Textbox div */
 .textbox{
   display: flex;
   position: absolute;
@@ -73,7 +74,7 @@ body {
   background-color: rgb(85, 85, 85);
 }
 
-
+/* Buttons div */
 .buttons{
   position: absolute;
   bottom: 0;
@@ -154,7 +155,7 @@ body {
   padding-left: 20vw;
 }
 
-
+/* Hidden modal */
 .modal-overlay:not([hidden]) {
   display: block;
   position: fixed;
@@ -203,11 +204,13 @@ body {
   font-family: "Press Start 2P", monospace;
 }
 
+/* Button pressing */
 .modal_button:active {
   box-shadow: 0 5px black;
   transform: translateY(4px);
 }
 
+/* Button hover */
 .modal_button:hover {
   background-color: rgb(85, 85, 85);
 }
