@@ -10,13 +10,12 @@
   </head>
 
   <body>
-
     <audio id="audio" loop>
       <source src="/Generator/prologue.mp3" />
     </audio>
 
     <img
-      src="/Pictures/generator.jpg"
+      src="/Pictures/generator.png"
       alt=""
       class="generator"
       id="generator"
@@ -39,26 +38,26 @@
     />
 
     <div class="textbox">
-    <p class="dialog" id="dialog"></p>
+      <p class="dialog" id="dialog"></p>
     </div>
 
     <div class="buttons">
-    <button
-      class="button"
-      id="dialog-next"
-      onclick="(change(), play())"
-      style="display: none"
-    >
-      Next
-    </button>
-    <button
-      class="button"
-      id="next-room"
-      onclick="nextRoom(5)"
-      style="display: none"
-    >
-      Next Room
-    </button>
+      <button
+        class="button"
+        id="dialog-next"
+        onclick="(change(), play())"
+        style="display: none"
+      >
+        Next
+      </button>
+      <button
+        class="button"
+        id="next-room"
+        onclick="nextRoom(5)"
+        style="display: none"
+      >
+        Next Room
+      </button>
     </div>
   </body>
 </html>
