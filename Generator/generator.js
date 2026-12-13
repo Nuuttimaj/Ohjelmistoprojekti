@@ -3,8 +3,8 @@ function play() {
   audio.play();
 }
 
-// break generator
-// upgrade armor
+// Break generator and upgrade player stats
+
 async function nextRoom(roomNumber, bool = false) {
   // change current room to roomNumber parameter
   await fetch("/api/change_room", {
@@ -19,6 +19,7 @@ async function nextRoom(roomNumber, bool = false) {
 
 let x = 0;
 
+// Switch case for Gratos dialogue
 function change(caseNumber) {
   if (caseNumber !== undefined) {
     x = caseNumber;
@@ -49,7 +50,7 @@ function change(caseNumber) {
       break;
   }
 }
-
+// Start Gratos dialogue if player has joined him else show generator.
 async function startGratosDialogue() {
   const stats = await playerInfo();
 
@@ -63,9 +64,10 @@ async function startGratosDialogue() {
     document.getElementById("generator").style.display = "";
   }
 }
-
+// Call startGratosDialogue to check if player has joined Gratos and show dialogue or generator
 startGratosDialogue();
 
+// Break generator and upgrade player stats
 async function breakGenerator() {
   try {
     const response = await fetch("/api/upgrade", { method: "POST" });

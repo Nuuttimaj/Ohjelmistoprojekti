@@ -7,11 +7,12 @@ function play() {
   audio.play();
 }
 
+// print ending text based if Gratos has joined or not
 async function printEnding() {
   const endingText = document.getElementById("endingText");
   try {
     const playerData = await playerInfo();
-    const gratosJoined = playerData.gratos_joined === true; // || playerData.gratos_joined === "true";
+    const gratosJoined = playerData.gratos_joined === true;
     const endingFile = gratosJoined
       ? "/tekstitiedostot/ending_2.txt"
       : "/tekstitiedostot/ending_1.txt";
@@ -22,7 +23,7 @@ async function printEnding() {
   }
 }
 
-// Funktio dialogin vaihtoon.
+// Function for changing the conversation.
 
 let x = 0;
 

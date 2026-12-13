@@ -1,4 +1,4 @@
-//Kysytään pelaajan nimeä HTML-sivulla ja tallennetaan se muuttujaan player.name. Tämä nimi voidaan sitten käyttää pelin aikan.
+// Ask player name and save it to sessionStorage
 let player = {
   name: "Player",
 };
@@ -28,23 +28,24 @@ function savePlayerName() {
 }
 
 document.getElementById("conversation").style.display = "none";
-// Funktio dialogin vaihtoon.
 
 let x = 0;
 
+// Switch case for prologue dialogue
 function change(caseNumber) {
   document.getElementById("conversation").style.display = "";
   if (caseNumber !== undefined) {
     x = caseNumber;
   } else if (x === 3 || x === 4) {
+    // when player answers "good" or "bad", skip to next case
     x = 5;
   } else {
     x++;
   }
 
-  const news = document.getElementById("news")
+  const news = document.getElementById("news");
   const conversation = document.getElementById("conversation");
-  const gratos = document.getElementById("gratos")
+  const gratos = document.getElementById("gratos");
 
   switch (x) {
     case 1:
@@ -56,14 +57,14 @@ function change(caseNumber) {
     case 2:
       conversation.innerText =
         "???: Hey, you. You're finally awake! How are you feeling?";
-        gratos.innerHTML = ` <img src="../Pictures/blackgratos.png" alt="gratos" class="gratos"> ` 
+      gratos.innerHTML = ` <img src="../Pictures/blackgratos.png" alt="gratos" class="gratos"> `;
       document.getElementById("continue-btn").style.display = "none";
       document.getElementById("next-btn1").style.display = "none";
       document.getElementById("next-btn").style.display = "none";
       document.getElementById("good-btn").style.display = "";
       document.getElementById("bad-btn").style.display = "";
       break;
-    // jos pelaaja valitsi "good" vaihtoehdon, niin näytetään seuraava teksti
+    // if player answers "good" show the next text
     case 3:
       conversation.innerText =
         "???: I highly doubt that. It's like you fell from the heavens.";
@@ -72,7 +73,7 @@ function change(caseNumber) {
       document.getElementById("next-btn").style.display = "";
 
       break;
-    // jos pelaaja valitsi "bad" vaihtoehdon, niin näytetään seuraava teksti
+    // if player answers "bad" show the next text
     case 4:
       conversation.innerText =
         "???: Well I'm not that surprised. You just fell from the heavens. You should be more careful.";
@@ -84,7 +85,7 @@ function change(caseNumber) {
       conversation.innerText = "???: Do you remember your name?";
       document.getElementById("gratos").style.display = "none";
       document.getElementById("next-btn").style.display = "none";
-      // Lisätään model popup joka kysyy pelaajan nimen
+      // show modal to ask player name
       document.getElementById("modal").hidden = false;
       break;
     case 6:
@@ -96,7 +97,7 @@ function change(caseNumber) {
       conversation.innerText = `???: Well, hello ${player.name}! Nice to meet you. My name is Gratos.`;
       break;
     case 8:
-      gratos.innerHTML = ` <img src="../Pictures/gratos.png" alt="gratos" class="gratos"> `
+      gratos.innerHTML = ` <img src="../Pictures/gratos.png" alt="gratos" class="gratos"> `;
       conversation.innerText = `Gratos: Here, take this sword. You will need it on your journey.`;
       break;
     case 9:
@@ -119,7 +120,7 @@ function change(caseNumber) {
       conversation.innerText = `${player.name}: I need to find a way out. There is a poster on the stone wall.`;
       break;
     case 15:
-      news.innerHTML = ` <img src="../Pictures/News.png" alt="news" class="news"> ` 
+      news.innerHTML = ` <img src="../Pictures/News.png" alt="news" class="news"> `;
       conversation.innerHTML = ` ${player.name}: The Goblin master is running a generator in The Dungeon which pollutes the environment!`;
       break;
     case 16:

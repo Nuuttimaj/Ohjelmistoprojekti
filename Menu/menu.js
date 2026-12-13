@@ -3,20 +3,20 @@ function play() {
   audio.play();
 }
 
+// reset current room number to 1 and gratos to false
 async function startGame() {
   await fetch("/api/reset", {
-    // reset current room number to 1 and gratos to false
     method: "POST",
   });
   window.location.href = "../Prologue/prologue.html"; // change url to prologue
 }
 
+// Load saved game and redirect to the current html page based on the current room number
 async function loadGame() {
-  const saveData = await playerInfo()
-  if (saveData.current_room == 1){
+  const saveData = await playerInfo();
+  if (saveData.current_room == 1) {
     window.location.href = "../Prologue/prologue.html";
-  }
-    else if (saveData.current_room > 1){
+  } else if (saveData.current_room > 1) {
     window.location.href = "../Combat/combat.html";
   }
 }

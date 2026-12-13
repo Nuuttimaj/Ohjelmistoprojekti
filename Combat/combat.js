@@ -1,5 +1,6 @@
 "use strict";
 
+// Create the player's weapon, player character, goblin and their stats.
 const sword = new Weapon("Sword", 6);
 const playerName = sessionStorage.getItem("playerName") || "Player";
 const player = new Player(playerName, 100);
@@ -16,6 +17,7 @@ function audio() {
 }
 
 function nextRoom() {
+  // Change HTML based on the player's progress.
   if (MGoblin.HP < 2) {
     window.location.href = "/Winner/winner.html";
   } else if (GGoblin.HP < 2) {
@@ -23,7 +25,7 @@ function nextRoom() {
   } else window.location.href = "/Navigation/navigation.html";
 }
 
-// Tämä jos pelaaja kuolee
+// Return to main menu after player dies.
 function menu() {
   window.location.href = "/Menu/menu.html";
 }
@@ -44,6 +46,7 @@ async function upgrade_player() {
   const response = await fetch("/api/upgrade", { method: "POST" });
   console.log("Player upgraded");
 
+  // Update stats with the values saved in savegame.json.
   const stats = await response.json();
   player.HP = stats.player_hp;
   sword.damage = stats.weapon_damage;
@@ -54,7 +57,7 @@ async function upgrade_player() {
 }
 
 async function changeGoblin() {
-  // change goblin picture, goblin hp and goblin damage
+  // Load saved progress and update the player and goblin for the current room.
   const stats = await playerInfo();
   current_room_number = Number(stats.current_room);
   if (![1, 2, 3, 4, 5].includes(current_room_number)) {
@@ -101,6 +104,7 @@ async function attack() {
     document.getElementById("goblinHP").innerText = `Goblin HP: ${goblin.HP}`;
 
     if (isDefeated) {
+      // Upgrades after winning battles and show the victory message.
       if (current_room_number >= 2 && current_room_number <= 4) {
         try {
           await upgrade_player();
@@ -115,11 +119,13 @@ async function attack() {
           "The Master Goblin has been defeated!";
       }
 
-      document.getElementById("goblinImage").style.pointerEvents = "none"; // estää goblinin kuvan klikkauksen
+      // Stops attacks after the goblin is defeated.
+      document.getElementById("goblinImage").style.pointerEvents = "none";
       document.getElementById("continue-btn").style.display = "";
       return;
     }
   } else {
+    // if player misses the attack, the goblin attacks back.
     const PlayerDefeat = player.takeDamage(goblin.deals);
     document.getElementById("playerHP").innerText =
       `${player.name} HP: ${player.HP}`;
