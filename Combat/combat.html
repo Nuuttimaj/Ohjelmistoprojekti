@@ -21,6 +21,7 @@
     </audio>
 
     <main>
+          <!-- Modal -->
       <div id="modal" class="modal-overlay show">
         <div class="modal-box">
           <h3>Goblin stands in your way!</h3>
@@ -36,6 +37,7 @@
           </button>
         </div>
       </div>
+          <!-- HP -->
       <div class="HP">
         <p id="playerHP"></p>
         <p id="goblinHP"></p>
@@ -48,6 +50,7 @@
         onclick="attack()"
       />
 
+          <!-- Death Modal -->
       <div id="death" hidden class="death-screen">
         <div class="death-box">
           <p>You Died</p>
@@ -62,7 +65,7 @@
 
       <p id="status-text">Attack by pressing the goblin!</p>
 
-      <!-- Tämä sitten kun pelaaja on päihittänyt goblinin -->
+      <!-- After player has defeated the enemy-->
       <button
         class="button"
         id="continue-btn"
