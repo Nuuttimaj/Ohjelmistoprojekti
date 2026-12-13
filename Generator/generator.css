@@ -28,6 +28,16 @@ body {
   padding-left: 20vw;
 }
 
+/* Armor image */
+.armor{
+  width: 35vw;
+}
+
+/* Generator image */
+.generator{
+  width: 35vw;
+}
+
 /* DIALOG */
 .dialog {
   width: 50vw;
