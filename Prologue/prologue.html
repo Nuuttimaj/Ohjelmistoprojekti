@@ -9,11 +9,12 @@
   </head>
 
   <body>
-
+    <!-- Audio -->
     <audio id="audio" loop>
       <source src="/Prologue/prologue.mp3" />
     </audio>
 
+        <!-- Text -->
     <p id="prologue-text" class="prolog">
       This game is best played in full screen.
       <br>
@@ -33,6 +34,7 @@
     <br>
       Good luck!
     </p>
+        <!-- Modal -->
       <div id="modal" hidden class="modal-overlay">
         <div class="modal-box">
           <h3>Type your name</h3>
@@ -41,13 +43,14 @@
         </div>
       </div>
 
-
+      <!-- Texts -->
       <p id="gratos" class="gratos"></p>
       <p id="news" class="news"></p>
       <div class="textbox">
         <p id="conversation" class="dialog"></p>
       </div>
 
+      <!-- Buttons -->
       <button class="button1" id="next-btn1" onclick="(change(), play())">
         Next
       </button>

@@ -33,6 +33,7 @@ body {
 
 }
 
+/* Textbox div */
 .textbox{
   display: flex;
   position: absolute;  
@@ -77,6 +78,7 @@ h1{
 
 }
 
+/* Buttons div */
 .buttons{
   position: absolute;
   bottom: 0;

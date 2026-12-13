@@ -20,12 +20,22 @@ body {
   text-align: center;
 }
 
-
+/* Gratos image */
 .gratos{
   width: 40vw;
   position: absolute;
   left: 0;
   padding-left: 20vw;
+}
+
+/* Armor image */
+.armor{
+  width: 35vw;
+}
+
+/* Generator image */
+.generator{
+  width: 35vw;
 }
 
 /* DIALOG */
@@ -64,7 +74,7 @@ body {
   background-color: rgb(85, 85, 85);
 }
 
-
+/* Buttons div */
 .buttons{
   position: absolute;
   bottom: 0;
