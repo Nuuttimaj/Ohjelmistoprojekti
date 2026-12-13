@@ -1,11 +1,3 @@
 flask
 gunicorn
-Combat
-Generator
-Menu
-Navigation
-Pictures
-Prologue
-SavingLoading
-tekstitiedostot
-Winner
+generator
